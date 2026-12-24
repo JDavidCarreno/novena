@@ -1,0 +1,1706 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061421">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Novena de Aguinaldos tradicional de Colombia, Día 9 (24 de diciembre): oraciones, consideración, gozos y villancicos para proyectar en TV y controlar desde el iPhone o el teclado.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Novena · Día 9">
+<title>Novena de Aguinaldos · Día 9 (24 de diciembre)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071426'/%3E%3Cpath d='M32 7l5 17 17 8-17 8-5 17-5-17-17-8 17-8z' fill='%23D4AF37'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23F8F5EE'/%3E%3C/svg%3E">
+<style>
+/* ==========================================================================
+   Novena de Aguinaldos · Día 9 — hoja de estilos autocontenida
+   ========================================================================== */
+:root {
+  --night-0: #030d16;
+  --night-1: #061421;
+  --night-2: #091d2d;
+  --pine-0: #04130f;
+  --pine-1: #08231d;
+  --cream: #F8F5EE;
+  --cream-soft: rgba(248, 245, 238, .84);
+  --cream-mute: rgba(248, 245, 238, .64);
+  --gold: #D4AF37;
+  --gold-soft: #F0D57A;
+  --gold-bright: #F7DF8F;
+  --gold-pale: #FBF0CC;
+  --line: rgba(212, 175, 55, .25);
+  --line-strong: rgba(212, 175, 55, .46);
+  --glass: rgba(4, 15, 23, .72);
+  --text-scale: 1;
+  --topbar-h: 64px;
+  --dock-clear: 98px;
+  --font-serif: Georgia, "Times New Roman", "Noto Serif", "Liberation Serif", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ease-out: cubic-bezier(.2, .75, .2, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--night-1);
+  color: var(--cream);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none;
+}
+body { position: fixed; inset: 0; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button:disabled { cursor: default; }
+svg { display: block; }
+p { margin: 0; }
+::selection { background: rgba(212, 175, 55, .35); color: var(--gold-pale); }
+:focus { outline: none; }
+:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---------- Fondo y atmósfera ---------- */
+#app { position: fixed; inset: 0; overflow: hidden; isolation: isolate; }
+.bg {
+  position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 62% 54% at 80% 2%, rgba(212, 175, 55, .13), transparent 62%),
+    radial-gradient(ellipse 58% 56% at 4% 16%, rgba(22, 83, 102, .30), transparent 72%),
+    radial-gradient(ellipse 78% 66% at 52% 112%, rgba(17, 82, 57, .48), transparent 72%),
+    linear-gradient(152deg, #061527 0%, #081b2e 32%, #08231f 68%, #04130f 100%);
+}
+.bg-glow {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 30% 42% at 83% 22%, rgba(240, 213, 122, .07), transparent 70%),
+    radial-gradient(ellipse 34% 38% at 12% 82%, rgba(28, 110, 80, .15), transparent 70%),
+    radial-gradient(ellipse at 50% 48%, transparent 50%, rgba(1, 7, 12, .52) 100%);
+}
+.bg-noise {
+  position: absolute; inset: 0; opacity: .055; mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+#snow { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; opacity: .9; transition: opacity .55s ease; }
+#snow.is-off { opacity: 0; }
+
+/* ---------- Barra de progreso ---------- */
+.progress {
+  position: absolute; top: 0; left: 0; right: 0; height: 4px; z-index: 55;
+  background: rgba(248, 245, 238, .085);
+  pointer-events: none;
+}
+.progress-bar {
+  width: 100%; height: 100%; transform-origin: 0 50%; transform: scaleX(0);
+  background: linear-gradient(90deg, #8c6f22 0%, var(--gold) 45%, var(--gold-bright) 100%);
+  box-shadow: 0 0 16px rgba(212, 175, 55, .55);
+  transition: transform .6s var(--ease-out);
+}
+
+/* ---------- Barra superior ---------- */
+.topbar {
+  position: absolute; top: 0; left: 0; right: 0; z-index: 30;
+  height: calc(var(--topbar-h) + env(safe-area-inset-top, 0px));
+  padding: env(safe-area-inset-top, 0px) clamp(16px, 3.2vw, 46px) 0;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  pointer-events: none;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--font-serif); font-size: clamp(.88rem, .8rem + .25vw, 1.06rem);
+  letter-spacing: .025em; color: var(--cream-soft);
+  transition: opacity .4s ease, transform .4s ease;
+}
+.brand svg { width: 19px; height: 19px; color: var(--gold-soft); filter: drop-shadow(0 0 8px rgba(212, 175, 55, .38)); }
+body.on-cover .brand { opacity: 0; transform: translateY(-5px); }
+.day-chip {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px;
+  background: rgba(4, 15, 23, .46); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  font-size: clamp(.64rem, .58rem + .18vw, .75rem); font-weight: 700;
+  letter-spacing: .15em; text-transform: uppercase; color: var(--cream-soft); white-space: nowrap;
+}
+.day-chip::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--gold-soft); box-shadow: 0 0 10px rgba(212, 175, 55, .8); flex: none; }
+.chip-short { display: none; }
+
+/* ---------- Escenario y diapositivas ---------- */
+.stage {
+  position: absolute; left: 0; right: 0; z-index: 2;
+  top: calc(var(--topbar-h) + env(safe-area-inset-top, 0px));
+  bottom: calc(var(--dock-clear) + env(safe-area-inset-bottom, 0px));
+}
+#slides { position: absolute; inset: 0; }
+.slide {
+  position: absolute; inset: 0; visibility: hidden; opacity: 0; pointer-events: none;
+  transform: translate3d(3.2%, 0, 0);
+  transition: opacity .36s ease, transform .62s var(--ease-out), visibility .62s;
+  will-change: opacity, transform;
+}
+.slide.is-prev { transform: translate3d(-3.2%, 0, 0); }
+.slide.is-next { transform: translate3d(3.2%, 0, 0); }
+.slide.is-active { visibility: visible; opacity: 1; pointer-events: auto; transform: translate3d(0, 0, 0); z-index: 2; }
+.slide-scroll {
+  width: 100%; height: 100%; overflow-y: auto; overflow-x: hidden;
+  padding: 0 clamp(18px, 4.5vw, 64px);
+  overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin; scrollbar-color: rgba(212, 175, 55, .35) transparent;
+}
+.slide-scroll::-webkit-scrollbar { width: 6px; }
+.slide-scroll::-webkit-scrollbar-thumb { background: rgba(212, 175, 55, .32); border-radius: 999px; }
+.slide-scroll::-webkit-scrollbar-track { background: transparent; }
+.slide-inner {
+  width: 100%; max-width: 1180px; margin: 0 auto; min-height: 100%;
+  padding: clamp(8px, 1.7vh, 20px) 0 clamp(12px, 2vh, 24px);
+  display: flex; flex-direction: column; justify-content: center;
+  font-size: 29px;
+  font-size: calc(clamp(1.18rem, 0.95rem + 0.85vw, 2.05rem) * var(--text-scale, 1));
+  line-height: 1.55; color: var(--cream);
+}
+.slide-inner > * { flex-shrink: 0; }
+.layout-cover .slide-inner { max-width: 1460px; }
+.layout-gozo .slide-inner { max-width: 1280px; }
+.layout-songs-menu .slide-inner { max-width: 1380px; }
+.layout-video .slide-inner { max-width: 1240px; }
+
+/* Entrada escalonada de elementos */
+@keyframes riseIn {
+  from { opacity: 0; transform: translate3d(0, 16px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.anim { opacity: 0; }
+.slide.is-active .anim { animation: riseIn .65s var(--ease-out) both; animation-delay: var(--delay, 0ms); }
+
+/* ---------- Cabecera de diapositiva ---------- */
+.slide-head { margin-bottom: clamp(14px, 2.3vh, 28px); }
+.head-top { display: flex; align-items: center; justify-content: space-between; gap: 10px 18px; flex-wrap: wrap; }
+.kicker {
+  font-family: var(--font-sans); font-size: .69em; line-height: 1.4;
+  letter-spacing: .16em; text-transform: uppercase; font-weight: 700;
+  color: var(--gold-soft); opacity: .94;
+}
+.slide-title {
+  margin: .16em 0 0; font-family: var(--font-serif); font-weight: 600;
+  font-size: 1.95em; line-height: 1.08; letter-spacing: -.012em;
+  color: var(--cream); text-wrap: balance;
+}
+.title-rule {
+  position: relative; width: 72px; height: 1px; margin-top: .75em;
+  background: linear-gradient(90deg, var(--gold), rgba(212, 175, 55, 0));
+}
+.title-rule::before {
+  content: ""; position: absolute; left: 0; top: -2.5px; width: 6px; height: 6px;
+  background: var(--gold-bright); transform: rotate(45deg); box-shadow: 0 0 12px rgba(212, 175, 55, .6);
+}
+
+.ghost-link {
+  display: inline-flex; align-items: center; gap: .5em; min-height: 38px;
+  padding: .45em .95em; border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, .28); background: rgba(4, 15, 23, .36);
+  color: var(--cream-soft); font-family: var(--font-sans); font-weight: 600;
+  font-size: clamp(.74rem, .68rem + .16vw, .84rem); letter-spacing: .06em; text-transform: uppercase;
+  transition: border-color .22s ease, color .22s ease, background .22s ease, transform .22s ease;
+}
+.ghost-link svg { width: 15px; height: 15px; }
+.ghost-link:hover { border-color: var(--gold); color: var(--gold-soft); background: rgba(212, 175, 55, .09); }
+.ghost-link:active { transform: scale(.97); }
+
+/* ---------- Portada ---------- */
+.cover-grid {
+  display: grid; grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr);
+  gap: clamp(20px, 4vw, 64px); align-items: center;
+}
+.cover-copy { min-width: 0; }
+.cover-eyebrow {
+  display: inline-flex; align-items: center; gap: .75em; margin: 0 0 clamp(16px, 2.2vh, 24px);
+  font-size: clamp(.68rem, .62rem + .2vw, .8rem); font-weight: 700;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--gold-soft);
+}
+.cover-eyebrow::before { content: ""; width: 34px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+.cover-title {
+  margin: 0; font-family: var(--font-serif); font-weight: 500;
+  font-size: clamp(3.05rem, 2.1rem + 4.4vw, 6rem); line-height: .98; letter-spacing: -.022em;
+  color: var(--cream); text-shadow: 0 18px 50px rgba(0, 0, 0, .28);
+}
+.cover-title span { display: block; }
+.cover-title .cover-title-line2 { color: var(--gold-pale); padding-left: .58em; }
+.cover-rule { width: 92px; height: 1px; margin: clamp(18px, 2.5vh, 28px) 0 clamp(14px, 2vh, 20px); background: linear-gradient(90deg, var(--gold-bright), rgba(212, 175, 55, .08)); position: relative; }
+.cover-rule::before { content: ""; position: absolute; left: 0; top: -3px; width: 7px; height: 7px; background: var(--gold-bright); transform: rotate(45deg); box-shadow: 0 0 16px rgba(212, 175, 55, .7); }
+.cover-day {
+  margin: 0; font-family: var(--font-serif); font-size: clamp(1.32rem, 1.02rem + 1.25vw, 2.1rem);
+  line-height: 1.25; color: var(--cream); letter-spacing: .005em;
+}
+.cover-day .gold { color: var(--gold-soft); font-weight: 700; }
+.cover-day .paren { color: var(--gold); font-weight: 400; }
+.cover-lead {
+  margin: clamp(14px, 2vh, 22px) 0 0; max-width: 34em;
+  font-size: clamp(.98rem, .92rem + .3vw, 1.16rem); line-height: 1.62; color: var(--cream-soft);
+}
+.cover-actions { display: flex; align-items: center; gap: 14px 20px; flex-wrap: wrap; margin-top: clamp(22px, 3.2vh, 36px); }
+.cta {
+  display: inline-flex; align-items: center; justify-content: center; gap: .7em;
+  min-height: 54px; padding: 0 1.5em; border-radius: 999px;
+  background: linear-gradient(135deg, #F3D986 0%, var(--gold) 55%, #BE982D 100%);
+  color: #1d1706; font-family: var(--font-sans); font-weight: 800; font-size: clamp(.9rem, .84rem + .2vw, 1.02rem);
+  letter-spacing: .035em; box-shadow: 0 14px 36px rgba(0, 0, 0, .34), 0 0 0 1px rgba(251, 240, 204, .28) inset, 0 0 24px rgba(212, 175, 55, .14);
+  transition: transform .22s ease, box-shadow .22s ease, filter .22s ease;
+}
+.cta svg { width: 18px; height: 18px; }
+.cta:hover { transform: translateY(-2px); filter: brightness(1.05); box-shadow: 0 18px 44px rgba(0, 0, 0, .4), 0 0 0 1px rgba(251, 240, 204, .4) inset, 0 0 34px rgba(212, 175, 55, .24); }
+.cta:active { transform: translateY(0) scale(.985); }
+.cover-hint { font-size: clamp(.72rem, .67rem + .16vw, .82rem); color: var(--cream-mute); line-height: 1.5; letter-spacing: .02em; }
+.cover-hint kbd {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 1.9em; height: 1.9em; padding: 0 .45em;
+  margin: 0 .12em; border-radius: 6px; border: 1px solid rgba(248, 245, 238, .2); background: rgba(248, 245, 238, .06);
+  font-family: var(--font-sans); font-size: .88em; color: var(--cream-soft); vertical-align: baseline;
+}
+.hint-mobile { display: none; }
+.cover-art-wrap { display: flex; align-items: center; justify-content: center; min-width: 0; }
+.hero-art { width: min(100%, 560px); height: auto; overflow: visible; filter: drop-shadow(0 24px 50px rgba(0, 0, 0, .28)); }
+.hero-star { animation: starPulse 5.5s ease-in-out infinite alternate; }
+.hero-rays { animation: rayPulse 7s ease-in-out infinite alternate; }
+@keyframes starPulse { from { opacity: .93; } to { opacity: 1; } }
+@keyframes rayPulse { from { opacity: .62; } to { opacity: 1; } }
+
+/* ---------- Oraciones ---------- */
+.prayer p {
+  margin: 0 0 .7em; font-size: 1em; line-height: 1.62; font-weight: 450;
+  color: var(--cream); letter-spacing: .002em; text-wrap: pretty;
+}
+.prayer p:last-child { margin-bottom: 0; }
+.amen { font-family: var(--font-serif); font-style: italic; font-weight: 600; color: var(--gold-soft); margin-left: .12em; white-space: nowrap; }
+.prayer .promise { color: var(--gold-soft); font-family: var(--font-serif); font-style: italic; font-weight: 500; }
+.prayer .accent { color: var(--gold-soft); font-family: var(--font-serif); font-style: italic; font-weight: 500; }
+.prayer.emphatic { font-size: 1.07em; line-height: 1.64; }
+.prayer.emphatic p { line-height: 1.64; }
+.final-ornament { display: flex; justify-content: center; margin-top: .8em; color: var(--gold); }
+.final-ornament svg { width: 1.25em; height: 1.25em; opacity: .85; }
+
+.prayer-callout {
+  display: flex; align-items: center; gap: .9em;
+  margin-top: clamp(18px, 2.8vh, 30px); padding: .82em 1.05em;
+  border: 1px solid var(--line-strong); border-left: 3px solid var(--gold); border-radius: 16px;
+  background: linear-gradient(90deg, rgba(212, 175, 55, .14), rgba(212, 175, 55, .035));
+  box-shadow: inset 0 1px 0 rgba(251, 240, 204, .06);
+}
+.beads { display: inline-flex; align-items: center; gap: .32em; flex: none; }
+.bead {
+  display: block; width: .64em; height: .64em; border-radius: 50%;
+  border: 1.5px solid var(--gold-soft); background: rgba(212, 175, 55, .24);
+  box-shadow: inset 0 0 0 2px rgba(4, 15, 23, .42), 0 0 10px rgba(212, 175, 55, .16);
+}
+.callout-text { display: flex; flex-direction: column; gap: .18em; min-width: 0; }
+.callout-title { font-family: var(--font-serif); font-weight: 700; font-size: .99em; line-height: 1.3; color: var(--gold-soft); }
+.callout-sub { font-size: .72em; line-height: 1.4; color: var(--cream-soft); letter-spacing: .015em; }
+
+/* ---------- Gozos ---------- */
+.gozo-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(22px, 4vw, 62px); align-items: center; }
+.gozo-stanza { min-width: 0; }
+.gozo-lines { margin: .4em 0 0; font-family: var(--font-serif); font-weight: 500; font-size: 1.23em; line-height: 1.56; color: var(--cream); letter-spacing: .002em; }
+.coro-gold {
+  position: relative; overflow: hidden; text-align: center;
+  padding: 1.1em 1.25em 1.15em; border-radius: 24px;
+  border: 1px solid rgba(212, 175, 55, .5);
+  background: linear-gradient(155deg, rgba(212, 175, 55, .18) 0%, rgba(212, 175, 55, .06) 52%, rgba(4, 15, 23, .24) 100%);
+  box-shadow: 0 22px 56px rgba(0, 0, 0, .24), inset 0 1px 0 rgba(251, 240, 204, .13), 0 0 40px rgba(212, 175, 55, .06);
+}
+.coro-gold::before, .coro-gold::after {
+  content: ""; position: absolute; width: 48px; height: 48px; pointer-events: none;
+  border: 0 solid rgba(240, 213, 122, .6);
+}
+.coro-gold::before { top: 9px; left: 9px; border-top-width: 1px; border-left-width: 1px; border-top-left-radius: 15px; }
+.coro-gold::after { bottom: 9px; right: 9px; border-bottom-width: 1px; border-right-width: 1px; border-bottom-right-radius: 15px; }
+.coro-gold-label {
+  display: inline-flex; align-items: center; gap: .7em; margin-bottom: .55em;
+  font-family: var(--font-sans); font-size: .6em; font-weight: 800; letter-spacing: .24em;
+  text-transform: uppercase; color: var(--gold-soft);
+}
+.coro-gold-label::before, .coro-gold-label::after { content: "✦"; font-size: .85em; letter-spacing: 0; opacity: .8; }
+.coro-gold-lines { margin: 0; font-family: var(--font-serif); font-weight: 500; font-size: 1.2em; line-height: 1.5; color: var(--gold-soft); }
+.coro-gold-lines strong { display: inline-block; margin-top: .22em; font-weight: 700; color: #F8E294; text-shadow: 0 0 28px rgba(212, 175, 55, .22); }
+
+/* Encabezado discreto + contador de progreso (una diapositiva por estrofa) */
+.gozo-top {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 14px 22px;
+  margin-bottom: clamp(14px, 2.4vh, 26px);
+  padding-bottom: clamp(10px, 1.6vh, 16px);
+  border-bottom: 1px solid rgba(248, 245, 238, .1);
+}
+.gozo-heading {
+  font-family: var(--font-sans); font-size: clamp(.7rem, .58rem + .3vw, .86rem); font-weight: 700;
+  letter-spacing: .16em; text-transform: uppercase; line-height: 1.5; color: var(--cream-mute);
+}
+.gozo-heading-main { color: var(--gold-soft); }
+.gozo-dash { margin: 0 .35em; opacity: .55; }
+.gozo-count {
+  flex: none; display: inline-flex; align-items: baseline; gap: .3em;
+  font-family: var(--font-sans); font-size: clamp(.72rem, .6rem + .28vw, .88rem); font-weight: 600;
+  letter-spacing: .1em; color: var(--cream-mute); font-variant-numeric: tabular-nums;
+}
+.gozo-count-now { font-size: 1.5em; font-weight: 700; color: var(--gold-soft); }
+.gozo-count-sep { opacity: .5; }
+
+/* Etiqueta de estrofa */
+.gozo-label {
+  display: flex; align-items: center; gap: .7em; margin-bottom: .58em;
+  font-family: var(--font-sans); font-size: .64em; font-weight: 700; letter-spacing: .2em;
+  text-transform: uppercase; color: var(--gold-soft); line-height: 1.3;
+}
+.gozo-label::after { content: ""; width: 2.6em; height: 1px; background: linear-gradient(90deg, rgba(212, 175, 55, .62), transparent); flex: none; }
+
+/* ---------- Villancicos: menú ---------- */
+.songs-intro { margin: -.25em 0 clamp(16px, 2.4vh, 24px); max-width: 42em; font-size: .9em; line-height: 1.55; color: var(--cream-soft); }
+.song-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 20px); }
+.song-card {
+  grid-column: span 2;
+  position: relative; display: flex; align-items: stretch; gap: .85em; overflow: hidden;
+  min-height: clamp(112px, 13.5vh, 142px); padding: clamp(15px, 1.7vw, 23px);
+  text-align: left; border-radius: 20px; border: 1px solid rgba(212, 175, 55, .24);
+  background: linear-gradient(150deg, rgba(11, 35, 45, .78) 0%, rgba(6, 22, 24, .66) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .045), 0 14px 34px rgba(0, 0, 0, .18);
+  transition: transform .28s var(--ease-out), border-color .28s ease, background .28s ease, box-shadow .28s ease;
+}
+/* Con 5 tarjetas: 3 arriba y 2 centradas abajo. */
+.song-card:nth-child(4) { grid-column: 2 / span 2; }
+.song-card:nth-child(5) { grid-column: 4 / span 2; }
+.song-card::before {
+  content: ""; position: absolute; inset: 0; opacity: 0; pointer-events: none;
+  background: radial-gradient(80% 110% at 100% 0%, rgba(212, 175, 55, .2), transparent 62%);
+  transition: opacity .28s ease;
+}
+.song-card:hover, .song-card:focus-visible {
+  transform: translateY(-4px); border-color: rgba(240, 213, 122, .66);
+  background: linear-gradient(150deg, rgba(15, 45, 53, .9) 0%, rgba(7, 28, 27, .78) 100%);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, .32), inset 0 1px 0 rgba(255, 255, 255, .08), 0 0 34px rgba(212, 175, 55, .08);
+}
+.song-card:hover::before, .song-card:focus-visible::before { opacity: 1; }
+.song-card:active { transform: translateY(-1px) scale(.992); }
+.song-num { position: relative; z-index: 1; flex: none; min-width: 1.45em; font-family: var(--font-serif); font-size: 1.48em; line-height: 1; color: var(--gold-soft); opacity: .92; }
+.song-card-main { position: relative; z-index: 1; display: flex; flex-direction: column; gap: .28em; min-width: 0; flex: 1; }
+.song-meta { font-family: var(--font-sans); font-size: clamp(.6rem, .56rem + .15vw, .7rem); font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: var(--gold-soft); opacity: .9; line-height: 1.35; }
+.song-name { font-family: var(--font-serif); font-weight: 600; font-size: 1.24em; line-height: 1.15; letter-spacing: -.004em; color: var(--cream); }
+.song-cue { font-size: .76em; line-height: 1.4; font-style: italic; color: var(--cream-mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.song-arrow { position: relative; z-index: 1; align-self: center; flex: none; color: var(--gold-soft); opacity: .55; transition: transform .28s var(--ease-out), opacity .28s ease; }
+.song-arrow svg { width: 1.3em; height: 1.3em; }
+.song-card:hover .song-arrow, .song-card:focus-visible .song-arrow { transform: translateX(4px); opacity: 1; }
+
+/* ---------- Villancicos: video con letra ---------- */
+.video-wrap { display: flex; flex-direction: column; align-items: center; width: 100%; }
+.video-frame {
+  position: relative; width: 100%; max-width: 1120px;
+  width: min(100%, 1120px, calc((100vh - 330px) * 1.7778));
+  margin: 0 auto; border-radius: 20px; overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, .42); background: #000;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .42), 0 0 0 1px rgba(251, 240, 204, .05) inset;
+}
+/* Abierto como archivo local no hay Referer y YouTube devuelve Error 153:
+   se muestra una portada que enlaza a YouTube, con algo menos de alto para la nota. */
+.local-file .video-frame {
+  width: min(100%, 1080px, calc((100vh - 380px) * 1.7778));
+}
+.video-ratio { position: relative; width: 100%; height: 0; padding-bottom: 56.25%; }
+.video-ratio iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+.video-poster {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; overflow: hidden;
+  text-decoration: none; color: var(--cream); -webkit-tap-highlight-color: transparent;
+  background: radial-gradient(ellipse at 50% 40%, rgba(212, 175, 55, .22), transparent 62%), linear-gradient(160deg, #0b2332, #061513);
+}
+.video-poster img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .58; transition: transform .6s var(--ease-out), opacity .3s ease; }
+.video-poster-shade {
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(4, 15, 23, .08) 0%, rgba(4, 15, 23, .58) 100%), linear-gradient(180deg, rgba(4, 15, 23, .08) 0%, rgba(4, 15, 23, .62) 100%);
+}
+.video-play {
+  position: relative; z-index: 1; display: flex; align-items: center; justify-content: center;
+  width: clamp(58px, 6.2vw, 88px); height: clamp(58px, 6.2vw, 88px); border-radius: 50%;
+  background: linear-gradient(135deg, #F3D986, var(--gold)); color: #1d1706;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .45), 0 0 0 10px rgba(212, 175, 55, .16), inset 0 0 0 1px rgba(255, 248, 225, .4);
+  transition: transform .25s var(--ease-out), box-shadow .25s ease;
+}
+.video-play svg { width: 46%; height: 46%; margin-left: 5%; }
+.video-poster:hover .video-play, .video-poster:focus-visible .video-play { transform: scale(1.08); box-shadow: 0 20px 48px rgba(0, 0, 0, .5), 0 0 0 14px rgba(212, 175, 55, .2), inset 0 0 0 1px rgba(255, 248, 225, .5); }
+.video-poster:hover img { transform: scale(1.035); opacity: .66; }
+.video-poster-label {
+  position: absolute; left: 50%; bottom: 8%; transform: translateX(-50%); z-index: 1; pointer-events: none;
+  padding: .5em 1.1em; border-radius: 999px; background: rgba(4, 15, 23, .82); border: 1px solid rgba(212, 175, 55, .48);
+  color: var(--gold-soft); font-family: var(--font-sans); font-size: clamp(.68rem, .62rem + .25vw, .86rem); font-weight: 700;
+  letter-spacing: .1em; text-transform: uppercase; white-space: nowrap;
+}
+.video-caption { margin: .7em 0 0; font-family: var(--font-sans); font-size: .68em; letter-spacing: .05em; color: var(--cream-mute); text-align: center; }
+.video-caption .star { color: var(--gold-soft); }
+.video-note { margin: .55em auto 0; max-width: 54em; text-align: center; font-family: var(--font-sans); font-size: clamp(.76rem, .68rem + .22vw, .86rem); line-height: 1.5; color: var(--cream-mute); }
+.video-note code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: .93em;
+  color: var(--gold-soft); background: rgba(248, 245, 238, .07); border: 1px solid rgba(248, 245, 238, .08);
+  padding: .08em .4em; border-radius: 5px; white-space: nowrap;
+}
+
+/* Etiqueta reutilizada (Gozos) */
+.lyric-label {
+  display: flex; align-items: center; gap: .7em; margin-bottom: .58em;
+  font-family: var(--font-sans); font-size: .64em; font-weight: 700; letter-spacing: .2em;
+  text-transform: uppercase; color: var(--gold-soft); line-height: 1.3;
+}
+.lyric-label::after { content: ""; width: 2.6em; height: 1px; background: linear-gradient(90deg, rgba(212, 175, 55, .62), transparent); flex: none; }
+
+/* ---------- Dock inferior ---------- */
+.dock {
+  position: absolute; left: 50%; bottom: max(16px, env(safe-area-inset-bottom, 0px)); transform: translateX(-50%);
+  z-index: 45; display: flex; align-items: center; gap: 3px;
+  max-width: calc(100vw - 20px); padding: 8px 10px; border-radius: 999px;
+  background: rgba(4, 15, 23, .76);
+  -webkit-backdrop-filter: blur(18px) saturate(125%); backdrop-filter: blur(18px) saturate(125%);
+  border: 1px solid rgba(212, 175, 55, .28);
+  box-shadow: 0 18px 52px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .07);
+  transition: opacity .3s ease, transform .3s ease;
+}
+.dock-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  min-width: 44px; height: 44px; padding: 0 13px; border-radius: 999px;
+  border: 1px solid transparent; color: var(--cream-soft);
+  font-family: var(--font-sans); font-size: clamp(.78rem, .74rem + .14vw, .86rem); font-weight: 600;
+  letter-spacing: .015em; white-space: nowrap; flex: none;
+  transition: background .2s ease, color .2s ease, border-color .2s ease, transform .16s ease, opacity .2s ease;
+}
+.dock-btn svg { width: 19px; height: 19px; flex: none; }
+.dock-btn:hover { background: rgba(248, 245, 238, .075); color: var(--cream); }
+.dock-btn:active { transform: scale(.95); }
+.dock-btn:disabled { opacity: .3; pointer-events: none; }
+.dock-btn.nav-next { color: var(--gold-soft); background: rgba(212, 175, 55, .13); border-color: rgba(212, 175, 55, .32); padding: 0 15px; }
+.dock-btn.nav-next:hover { background: rgba(212, 175, 55, .22); border-color: rgba(212, 175, 55, .55); color: var(--gold-bright); }
+.dock-sep { width: 1px; height: 24px; margin: 0 4px; background: rgba(248, 245, 238, .13); flex: none; }
+.counter { display: inline-flex; align-items: baseline; justify-content: center; gap: .28em; min-width: 62px; padding: 0 4px; font-family: var(--font-serif); font-size: .9rem; letter-spacing: .02em; color: var(--cream-mute); white-space: nowrap; user-select: none; }
+.counter #curNum { color: var(--gold-soft); font-weight: 700; }
+.counter-slash { opacity: .45; }
+.font-group { display: inline-flex; align-items: center; gap: 2px; flex: none; }
+.dock-btn.font-btn { padding: 0 9px; font-family: var(--font-serif); font-size: .98rem; font-weight: 700; letter-spacing: -.01em; border-color: rgba(248, 245, 238, .1); }
+.dock-btn.font-btn:hover { border-color: rgba(212, 175, 55, .35); }
+.snow-btn .icon-slash { opacity: 0; transition: opacity .2s ease; }
+.snow-btn[aria-pressed="true"] { color: var(--gold-soft); }
+.snow-btn[aria-pressed="true"] svg { filter: drop-shadow(0 0 7px rgba(212, 175, 55, .35)); }
+.snow-btn[aria-pressed="false"] { opacity: .72; }
+.snow-btn[aria-pressed="false"] .icon-slash { opacity: 1; }
+.snow-btn[aria-pressed="false"]:hover { opacity: 1; }
+.icon-exit { display: none; }
+body.is-fullscreen .icon-enter { display: none; }
+body.is-fullscreen .icon-exit { display: block; }
+
+/* ---------- Pista de desplazamiento ---------- */
+.scroll-hint {
+  position: absolute; left: 50%; bottom: 4px; z-index: 6; transform: translate(-50%, 8px);
+  display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px 6px 14px; border-radius: 999px;
+  background: rgba(4, 15, 23, .86); border: 1px solid rgba(212, 175, 55, .32);
+  color: var(--cream-soft); font-family: var(--font-sans); font-size: 12px; font-weight: 600; letter-spacing: .04em;
+  opacity: 0; pointer-events: none; transition: opacity .25s ease, transform .25s ease; white-space: nowrap;
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+.scroll-hint.is-visible { opacity: 1; transform: translate(-50%, 0); }
+.scroll-hint svg { width: 15px; height: 15px; color: var(--gold-soft); animation: hintBob 1.6s ease-in-out infinite; }
+@keyframes hintBob { 0%, 100% { transform: translateY(-1px); } 50% { transform: translateY(3px); } }
+
+/* ---------- Toast ---------- */
+.toast {
+  position: absolute; left: 50%; bottom: calc(var(--dock-clear) + env(safe-area-inset-bottom, 0px) + 2px); z-index: 80;
+  transform: translate(-50%, 10px); opacity: 0; pointer-events: none;
+  max-width: calc(100vw - 32px); padding: 10px 18px; border-radius: 999px;
+  background: rgba(4, 15, 23, .94); border: 1px solid rgba(212, 175, 55, .4);
+  box-shadow: 0 16px 42px rgba(0, 0, 0, .45); color: var(--cream);
+  font-family: var(--font-sans); font-size: clamp(.78rem, .74rem + .15vw, .88rem); font-weight: 600; line-height: 1.35; text-align: center;
+  transition: opacity .25s ease, transform .25s ease;
+}
+.toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+
+/* ---------- Drawer de secciones ---------- */
+.drawer-backdrop {
+  position: absolute; inset: 0; z-index: 60; background: rgba(1, 7, 11, .64);
+  -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px);
+  opacity: 0; visibility: hidden; transition: opacity .35s ease, visibility .35s;
+}
+body.drawer-open .drawer-backdrop { opacity: 1; visibility: visible; }
+.drawer {
+  position: absolute; top: 0; bottom: 0; left: 0; z-index: 65;
+  width: min(440px, 90vw); display: flex; flex-direction: column;
+  background: linear-gradient(178deg, #0a1f2f 0%, #071b21 52%, #051511 100%);
+  border-right: 1px solid rgba(212, 175, 55, .28);
+  box-shadow: 30px 0 80px rgba(0, 0, 0, .52);
+  transform: translate3d(-104%, 0, 0); visibility: hidden;
+  transition: transform .5s var(--ease-out), visibility .5s;
+  padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+body.drawer-open .drawer { transform: translate3d(0, 0, 0); visibility: visible; }
+.drawer-head {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;
+  padding: 26px 24px 18px; border-bottom: 1px solid rgba(212, 175, 55, .18); flex: none;
+}
+.drawer-eyebrow { font-family: var(--font-sans); font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-soft); margin-bottom: 6px; }
+.drawer-title { margin: 0; font-family: var(--font-serif); font-weight: 600; font-size: 30px; line-height: 1.1; color: var(--cream); letter-spacing: -.01em; }
+.drawer-close {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(212, 175, 55, .26);
+  background: rgba(4, 15, 23, .35); color: var(--cream-soft);
+  transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+}
+.drawer-close svg { width: 19px; height: 19px; }
+.drawer-close:hover { background: rgba(212, 175, 55, .12); border-color: var(--gold); color: var(--gold-soft); }
+.drawer-close:active { transform: scale(.94); }
+.drawer-nav { flex: 1; overflow-y: auto; padding: 14px 14px 20px; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgba(212, 175, 55, .3) transparent; }
+.drawer-nav::-webkit-scrollbar { width: 5px; }
+.drawer-nav::-webkit-scrollbar-thumb { background: rgba(212, 175, 55, .3); border-radius: 999px; }
+.drawer-group { margin-bottom: 5px; }
+.drawer-item {
+  display: flex; align-items: center; gap: 13px; width: 100%; text-align: left;
+  padding: 11px 12px; border-radius: 14px; border: 1px solid transparent; color: var(--cream);
+  transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+.drawer-item:hover { background: rgba(248, 245, 238, .055); }
+.drawer-item.is-current { background: linear-gradient(90deg, rgba(212, 175, 55, .16), rgba(212, 175, 55, .035)); border-color: rgba(212, 175, 55, .32); }
+.drawer-num { flex: none; width: 28px; font-family: var(--font-serif); font-size: 15px; font-weight: 700; letter-spacing: .03em; color: var(--gold-soft); opacity: .82; }
+.drawer-item.is-current .drawer-num { opacity: 1; }
+.drawer-body { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.drawer-item-title { font-family: var(--font-serif); font-size: 18px; font-weight: 600; line-height: 1.22; color: var(--cream); }
+.drawer-item-meta { font-family: var(--font-sans); font-size: 11.5px; line-height: 1.35; color: var(--cream-mute); letter-spacing: .015em; }
+.drawer-chev { flex: none; color: var(--gold-soft); opacity: .45; }
+.drawer-chev svg { width: 17px; height: 17px; }
+.drawer-item.is-current .drawer-chev { opacity: .95; }
+.drawer-sub { display: flex; flex-direction: column; gap: 2px; margin: 2px 0 8px 42px; padding-left: 13px; border-left: 1px solid rgba(212, 175, 55, .22); }
+.drawer-subitem {
+  display: flex; align-items: center; gap: 9px; width: 100%; min-height: 38px; padding: 7px 10px; border-radius: 10px;
+  text-align: left; color: var(--cream-soft); font-family: var(--font-sans); font-size: 13.5px; font-weight: 500; line-height: 1.3;
+  border: 1px solid transparent; transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+.drawer-subitem:hover { background: rgba(248, 245, 238, .055); color: var(--cream); }
+.drawer-subitem.is-current { color: var(--gold-soft); background: rgba(212, 175, 55, .1); border-color: rgba(212, 175, 55, .24); font-weight: 700; }
+.drawer-subnum { flex: none; width: 20px; font-family: var(--font-serif); font-size: 12px; color: var(--gold-soft); opacity: .8; }
+.drawer-foot {
+  flex: none; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 14px 24px 18px; border-top: 1px solid rgba(212, 175, 55, .18);
+  font-family: var(--font-sans); font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--cream-mute);
+}
+.drawer-foot .star { color: var(--gold-soft); font-size: 13px; }
+
+/* ---------- Adaptación a pantallas ---------- */
+@media (max-width: 1180px) {
+  .dock-label-fs { display: none; }
+  #fullscreenBtn { padding: 0 11px; }
+}
+@media (max-width: 1020px) {
+  .song-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .song-card, .song-card:nth-child(4), .song-card:nth-child(5) { grid-column: auto; }
+  .song-card { min-height: 104px; }
+}
+@media (max-width: 860px) {
+  .cover-grid { grid-template-columns: 1fr; gap: 8px; text-align: center; }
+  .cover-art-wrap { order: -1; }
+  .hero-art { width: min(46vw, 230px); }
+  .cover-eyebrow { justify-content: center; margin-bottom: 10px; }
+  .cover-eyebrow::before { display: none; }
+  .cover-title { font-size: clamp(2.75rem, 10vw, 4.5rem); }
+  .cover-title .cover-title-line2 { padding-left: 0; }
+  .cover-rule { margin-left: auto; margin-right: auto; }
+  .cover-lead { margin-left: auto; margin-right: auto; }
+  .cover-actions { justify-content: center; }
+  .cover-hint .hint-desktop { display: none; }
+  .cover-hint .hint-mobile { display: inline; }
+  .gozo-grid { grid-template-columns: 1fr; gap: clamp(16px, 2.8vh, 26px); align-items: start; }
+  .gozo-grid .coro-gold { width: 100%; }
+}
+@media (max-width: 760px) {
+  :root { --topbar-h: 52px; --dock-clear: 86px; }
+  .brand { font-size: .82rem; gap: 7px; }
+  .brand svg { width: 16px; height: 16px; }
+  .day-chip { padding: 7px 11px; letter-spacing: .11em; gap: 6px; }
+  .chip-long { display: none; }
+  .chip-short { display: inline; }
+  .dock { bottom: max(10px, env(safe-area-inset-bottom, 0px)); width: calc(100vw - 20px); max-width: 520px; padding: 6px; gap: 1px; justify-content: space-between; }
+  .dock-btn { flex: 1 1 0; min-width: 0; height: 46px; padding: 0 4px; gap: 0; font-size: .78rem; }
+  .dock-btn.nav-next { padding: 0 4px; }
+  .dock-btn.font-btn { flex: none; width: 40px; min-width: 40px; padding: 0; font-size: .92rem; }
+  .dock-label { display: none; }
+  .dock-sep { display: none; }
+  .font-group { flex: 0 0 auto; gap: 1px; }
+  .counter { flex: 0 0 42px; min-width: 42px; padding: 0; font-size: .78rem; gap: .16em; }
+  .slide-scroll { padding: 0 clamp(16px, 4.8vw, 26px); }
+  .slide-inner { font-size: calc(clamp(1.19rem, 0.95rem + 0.9vw, 1.7rem) * var(--text-scale, 1)); }
+  .slide-title { font-size: 1.7em; }
+  .slide-head { margin-bottom: clamp(12px, 2vh, 20px); }
+  .gozo-lines { font-size: 1.08em; line-height: 1.52; }
+  .coro-gold { padding: .9em 1em 1em; border-radius: 20px; }
+  .coro-gold-lines { font-size: 1.08em; }
+  .prayer-callout { align-items: flex-start; padding: .76em .9em; gap: .75em; border-radius: 14px; }
+  .beads { padding-top: .28em; }
+  .song-grid { gap: 10px; }
+  .songs-intro { font-size: .86em; }
+  .song-card { min-height: 92px; padding: 13px 14px; border-radius: 16px; }
+  .song-name { font-size: 1.12em; }
+  .song-num { font-size: 1.28em; }
+  .song-cue { font-size: .72em; }
+  .drawer-head { padding: 20px 18px 14px; }
+  .drawer-title { font-size: 26px; }
+  .drawer-nav { padding: 10px 8px 16px; }
+  .drawer-item { padding: 10px 10px; gap: 10px; }
+  .drawer-item-title { font-size: 17px; }
+  .drawer-sub { margin-left: 34px; }
+  .drawer-foot { padding: 12px 18px 14px; }
+}
+@media (max-width: 640px) {
+  .song-grid { grid-template-columns: 1fr; }
+  .song-card { min-height: 0; padding: 12px 15px; align-items: center; }
+  .song-card-main { gap: .15em; }
+  .song-meta { font-size: 10px; }
+  .song-name { font-size: 1.08em; }
+  .cover-title { font-size: clamp(2.65rem, 12.2vw, 3.4rem); }
+  .cover-lead { font-size: .95rem; }
+  .cta { min-height: 50px; padding: 0 1.3em; }
+  .cover-actions { gap: 12px; margin-top: 18px; }
+  .hero-art { width: min(42vw, 200px); }
+}
+@media (max-width: 380px) {
+  .topbar { padding-left: 12px; padding-right: 12px; }
+  .brand span { max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .cover-title { font-size: 2.45rem; }
+  .hero-art { width: min(38vw, 170px); }
+  .counter { flex-basis: 38px; min-width: 38px; font-size: .72rem; }
+}
+@media (max-height: 820px) and (min-width: 861px) {
+  :root { --topbar-h: 54px; --dock-clear: 80px; }
+  .slide-inner { font-size: calc(clamp(1.04rem, 0.86rem + 0.78vw, 1.72rem) * var(--text-scale, 1)); }
+  .slide-head { margin-bottom: clamp(8px, 1.8vh, 16px); }
+  .slide-title { font-size: 1.72em; }
+  .prayer p { line-height: 1.58; }
+  .cover-title { font-size: clamp(2.6rem, 1.9rem + 3.6vw, 4.6rem); }
+  .cover-actions { margin-top: 16px; }
+  .cover-lead { margin-top: 10px; }
+  .hero-art { width: min(100%, 470px); }
+  .songs-intro { margin-bottom: 12px; font-size: .84em; }
+  .song-grid { gap: 12px; }
+  .song-card { min-height: 0; padding: 12px 16px; gap: .7em; border-radius: 16px; }
+  .song-num { font-size: 1.2em; }
+  .song-name { font-size: 1.1em; line-height: 1.1; }
+  .song-meta { font-size: .6em; letter-spacing: .12em; }
+  .song-cue { font-size: .68em; }
+  .song-arrow svg { width: 1.05em; height: 1.05em; }
+  .gozo-lines { font-size: 1.12em; line-height: 1.46; }
+  .coro-gold { padding: .85em 1.05em .9em; }
+  .coro-gold-lines { font-size: 1.08em; }
+  .video-frame { max-width: 740px; }
+  .video-caption { margin-top: .55em; }
+  .video-note { margin-top: .45em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+  .slide.is-active .anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+  .hero-star, .hero-rays, .scroll-hint svg { animation: none !important; }
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="bg" aria-hidden="true"><div class="bg-glow"></div><div class="bg-noise"></div></div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <div class="progress" role="progressbar" aria-label="Progreso de la presentación" aria-valuemin="1" aria-valuemax="32" aria-valuenow="1" id="progress">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <header class="topbar" id="topbar">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" focusable="false"><path d="M12 1.8l2.2 8L22.2 12l-8 2.2-2.2 8-2.2-8-8-2.2 8-2.2z" fill="currentColor"/><circle cx="12" cy="12" r="1.7" fill="#061421"/></svg>
+      <span>Novena de Aguinaldos</span>
+    </div>
+    <div class="day-chip" aria-label="Día 9, 24 de diciembre">
+      <span class="chip-long">Día 9 · 24 de diciembre</span>
+      <span class="chip-short">Día 9 · 24 dic</span>
+    </div>
+  </header>
+
+  <main class="stage" id="stage" aria-label="Presentación de la Novena de Aguinaldos">
+    <div id="slides"></div>
+    <div class="scroll-hint" id="scrollHint" aria-hidden="true">
+      <span>Desliza para leer</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+  </main>
+
+  <div class="dock" id="dock" role="toolbar" aria-label="Controles de la presentación">
+    <button type="button" class="dock-btn" id="menuBtn" aria-label="Abrir secciones" aria-expanded="false" aria-controls="drawer" title="Secciones (M)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" focusable="false"><path d="M4 7h16M4 12h16M4 17h11"/></svg>
+      <span class="dock-label">Secciones</span>
+    </button>
+    <span class="dock-sep" aria-hidden="true"></span>
+    <button type="button" class="dock-btn nav-prev" id="prevBtn" aria-label="Diapositiva anterior" title="Anterior (←)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M15 5l-7 7 7 7"/></svg>
+      <span class="dock-label">Anterior</span>
+    </button>
+    <div class="counter" aria-hidden="true"><span id="curNum">01</span><span class="counter-slash">/</span><span id="totalNum">32</span></div>
+    <button type="button" class="dock-btn nav-next" id="nextBtn" aria-label="Siguiente diapositiva" title="Siguiente (→ o Espacio)">
+      <span class="dock-label">Siguiente</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <span class="dock-sep" aria-hidden="true"></span>
+    <div class="font-group" role="group" aria-label="Tamaño del texto">
+      <button type="button" class="dock-btn font-btn" id="fontDownBtn" aria-label="Reducir tamaño del texto" title="Reducir texto (−)">A−</button>
+      <button type="button" class="dock-btn font-btn" id="fontUpBtn" aria-label="Aumentar tamaño del texto" title="Aumentar texto (+)">A+</button>
+    </div>
+    <span class="dock-sep" aria-hidden="true"></span>
+    <button type="button" class="dock-btn snow-btn" id="snowBtn" aria-label="Ocultar nieve" aria-pressed="true" title="Mostrar u ocultar nieve (S)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+        <path d="M2 12h20M12 2v20M20 16l-4-4 4-4M4 8l4 4-4 4M16 4l-4 4-4-4M8 20l4-4 4 4"/>
+        <path class="icon-slash" d="M4 4l16 16" stroke-width="2.1"/>
+      </svg>
+      <span class="dock-label">Nieve</span>
+    </button>
+    <button type="button" class="dock-btn" id="fullscreenBtn" aria-label="Activar pantalla completa" aria-pressed="false" title="Pantalla completa (F)">
+      <svg class="icon-enter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+      <svg class="icon-exit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 3v3a2 2 0 0 1-2 2H3M21 8h-3a2 2 0 0 1-2-2V3M3 16h3a2 2 0 0 1 2 2v3M16 21v-3a2 2 0 0 1 2-2h3"/></svg>
+      <span class="dock-label dock-label-fs">Pantalla completa</span>
+    </button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-eyebrow">Novena de Aguinaldos</div>
+        <h2 class="drawer-title" id="drawerTitle">Secciones</h2>
+      </div>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Cerrar secciones">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="drawer-nav" id="drawerNav" aria-label="Ir a una sección"></nav>
+    <div class="drawer-foot"><span>Día 9 · 24 de diciembre</span><span class="star" aria-hidden="true">✦</span></div>
+  </aside>
+
+  <div class="sr-only" id="liveRegion" aria-live="polite" aria-atomic="true"></div>
+</div>
+<noscript>
+  <div style="position:fixed;inset:0;z-index:999;display:flex;align-items:center;justify-content:center;padding:24px;background:#061421;color:#F8F5EE;font-family:Georgia,serif;text-align:center;">Activa JavaScript en tu navegador para ver la Novena de Aguinaldos.</div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ======================================================================
+     1. Utilidades de contenido
+     ====================================================================== */
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+    });
+  }
+  function amen() { return '<span class="amen">Amén.</span>'; }
+  function prayerBlock(paragraphs, extraClass) {
+    return '<div class="prayer anim' + (extraClass ? ' ' + extraClass : '') + '">' +
+      paragraphs.map(function (p) { return '<p>' + p + '</p>'; }).join('') + '</div>';
+  }
+  function beads(n) {
+    var out = '<span class="beads" aria-hidden="true">';
+    for (var i = 0; i < n; i++) out += '<span class="bead"></span>';
+    return out + '</span>';
+  }
+  function callout(n, title, sub) {
+    return '<div class="prayer-callout anim">' + beads(n) + '<div class="callout-text"><div class="callout-title">' + title + '</div>' +
+      (sub ? '<div class="callout-sub">' + sub + '</div>' : '') + '</div></div>';
+  }
+  var STAR_SMALL = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>';
+  var ARROW_RIGHT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  var MENU_LINK = '<button type="button" class="ghost-link" data-go="songs-menu" aria-label="Volver al menú de villancicos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Menú de villancicos</button>';
+
+  /* ======================================================================
+     2. Portada: ilustración SVG original (Estrella de Belén y pesebre)
+     ====================================================================== */
+  var STAR_PATH = 'M300 96 L313 182.6 L358 156 L331.4 201 L418 214 L331.4 227 L358 272 L313 245.4 L300 332 L287 245.4 L242 272 L268.6 227 L182 214 L268.6 201 L242 156 L287 182.6 Z';
+  var STAR_INNER = 'M300 148 L312.7 201.3 L366 214 L312.7 226.7 L300 280 L287.3 226.7 L234 214 L287.3 201.3 Z';
+  var HERO_RAYS = [
+    [300, 70, 300, 32], [337.8, 73, 343.5, 51.7], [372, 89.3, 383, 70.2], [403.2, 110.8, 430.1, 83.9],
+    [424.7, 142, 443.8, 131], [441, 176.2, 462.3, 170.5], [444, 214, 482, 214], [441, 251.8, 462.3, 257.5],
+    [424.7, 286, 443.8, 297], [403.2, 317.2, 430.1, 344.1], [372, 338.7, 383, 357.8],
+    [228, 338.7, 217, 357.8], [196.8, 317.2, 169.9, 344.1], [175.3, 286, 156.2, 297], [159, 251.8, 137.7, 257.5],
+    [156, 214, 118, 214], [159, 176.2, 137.7, 170.5], [175.3, 142, 156.2, 131], [196.8, 110.8, 169.9, 83.9],
+    [228, 89.3, 217, 70.2], [262.2, 73, 256.5, 51.7]
+  ].map(function (r) { return '<line x1="' + r[0] + '" y1="' + r[1] + '" x2="' + r[2] + '" y2="' + r[3] + '"/>'; }).join('');
+  function sparkle(x, y, s, o) {
+    return '<path d="M' + x + ' ' + (y - s) + ' l' + (s * .3) + ' ' + (s * .7) + ' ' + (s * .7) + ' ' + (s * .3) + ' -' + (s * .7) + ' ' + (s * .3) + ' -' + (s * .3) + ' ' + (s * .7) + ' -' + (s * .3) + ' -' + (s * .7) + ' -' + (s * .7) + ' -' + (s * .3) + ' ' + (s * .7) + ' -' + (s * .3) + 'z" opacity="' + o + '"/>';
+  }
+  var HERO_ART =
+    '<svg class="hero-art" viewBox="0 0 600 600" role="img" aria-label="Estrella de Belén resplandeciendo sobre el pesebre con el Niño Jesús, María y José">' +
+      '<defs>' +
+        '<radialGradient id="heroGlow" cx="50%" cy="36%" r="55%">' +
+          '<stop offset="0%" stop-color="#F8DD8B" stop-opacity=".42"/>' +
+          '<stop offset="40%" stop-color="#D4AF37" stop-opacity=".16"/>' +
+          '<stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>' +
+        '</radialGradient>' +
+        '<linearGradient id="goldStar" x1="0" y1="0" x2="1" y2="1">' +
+          '<stop offset="0%" stop-color="#FFF7DC"/><stop offset="42%" stop-color="#F2D67E"/><stop offset="100%" stop-color="#C99E32"/>' +
+        '</linearGradient>' +
+        '<linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="1">' +
+          '<stop offset="0%" stop-color="#F5DE8C" stop-opacity="1"/><stop offset="100%" stop-color="#D4AF37" stop-opacity=".68"/>' +
+        '</linearGradient>' +
+        '<filter id="blurGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="13"/></filter>' +
+      '</defs>' +
+      '<circle cx="300" cy="300" r="256" fill="none" stroke="#D4AF37" stroke-opacity=".25" stroke-width="1.2"/>' +
+      '<circle cx="300" cy="300" r="238" fill="none" stroke="#D4AF37" stroke-opacity=".4" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0.5 10"/>' +
+      '<circle cx="300" cy="300" r="214" fill="none" stroke="#F0D57A" stroke-opacity=".08" stroke-width="1"/>' +
+      '<ellipse cx="300" cy="236" rx="208" ry="202" fill="url(#heroGlow)"/>' +
+      '<g class="hero-rays" stroke="#F0D57A" stroke-opacity=".42" stroke-width="1.5" stroke-linecap="round">' + HERO_RAYS + '</g>' +
+      '<g fill="#F0D57A">' +
+        sparkle(103, 133, 12, .62) + sparkle(505, 108, 10, .52) + sparkle(112, 432, 8, .45) +
+        sparkle(512, 396, 10, .48) + sparkle(203, 69, 7, .5) + sparkle(432, 59, 6, .42) + sparkle(168, 505, 6, .42) +
+        '<circle cx="82" cy="312" r="1.8" opacity=".55"/><circle cx="531" cy="282" r="1.8" opacity=".5"/><circle cx="498" cy="463" r="1.4" opacity=".4"/>' +
+      '</g>' +
+      '<g class="hero-star">' +
+        '<path d="' + STAR_PATH + '" fill="#D4AF37" opacity=".55" filter="url(#blurGlow)"/>' +
+        '<path d="' + STAR_PATH + '" fill="url(#goldStar)" stroke="#FBEFC5" stroke-opacity=".85" stroke-width="1.2" stroke-linejoin="round"/>' +
+        '<path d="' + STAR_INNER + '" fill="#FFF7DC" fill-opacity=".25"/>' +
+        '<circle cx="300" cy="214" r="5" fill="#FFF9E6" opacity=".92"/>' +
+      '</g>' +
+      '<g fill="none" stroke="url(#goldLine)" stroke-linecap="round" stroke-linejoin="round">' +
+        '<path d="M58 522 C130 504 202 514 300 511 C392 508 470 500 542 520" stroke-width="1.8" stroke-opacity=".44"/>' +
+        '<path d="M92 540 C190 524 414 534 512 538" stroke-width="1.2" stroke-opacity=".2"/>' +
+        '<path d="M166 456 L300 388 L434 456" stroke-width="2.2" stroke-opacity=".8"/>' +
+        '<path d="M186 456 L300 400 L414 456" stroke-width="1" stroke-opacity=".3"/>' +
+        '<path d="M190 456 V514 M410 456 V514" stroke-width="1.8" stroke-opacity=".62"/>' +
+        '<path d="M190 468 L208 456 M410 468 L392 456" stroke-width="1.1" stroke-opacity=".38"/>' +
+        '<path d="M190 456 L178 446 M190 456 L202 446 M410 456 L398 446 M410 456 L422 446" stroke-width="1.1" stroke-opacity=".38"/>' +
+      '</g>' +
+      /* José */
+      '<g class="hero-joseph">' +
+        '<path d="M391 431 C391 419 404 417 407 427" fill="none" stroke="#F0D57A" stroke-width="2" stroke-linecap="round" stroke-opacity=".85"/>' +
+        '<path d="M391 431 L393 518" fill="none" stroke="#F0D57A" stroke-width="2" stroke-linecap="round" stroke-opacity=".85"/>' +
+        '<path d="M360 462 C376 470 386 489 393 514 C382 518 358 518 340 515 C343 499 350 478 358 462 Z" fill="#081b26" stroke="#D4AF37" stroke-width="1.7" stroke-linejoin="round"/>' +
+        '<circle cx="358" cy="452" r="8.6" fill="#081b26" stroke="#D4AF37" stroke-width="1.7"/>' +
+        '<path d="M351 463 C352 458 355 456 359 456" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-linecap="round" stroke-opacity=".6"/>' +
+        '<path d="M351 483 C340 478 331 480 323 487" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round"/>' +
+      '</g>' +
+      /* María */
+      '<g class="hero-mary">' +
+        '<path d="M233 468 C218 478 208 495 201 514 C212 518 235 518 254 515 C251 500 247 483 240 469 Z" fill="#081b26" stroke="#D4AF37" stroke-width="1.7" stroke-linejoin="round"/>' +
+        '<path d="M228 459 C228 447 238 441 247 445 C254 448 255 458 250 466 C244 473 231 471 228 459 Z" fill="#081b26" stroke="#D4AF37" stroke-width="1.7" stroke-linejoin="round"/>' +
+        '<path d="M237 449 C233 457 234 465 240 470" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-linecap="round" stroke-opacity=".6"/>' +
+        '<path d="M245 486 C255 481 265 482 274 488" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round"/>' +
+      '</g>' +
+      /* Pesebre y Niño */
+      '<g class="hero-manger">' +
+        '<circle cx="300" cy="468" r="16" fill="rgba(240,213,122,.14)" stroke="#F0D57A" stroke-width="1" stroke-opacity=".7"/>' +
+        '<path d="M300 447 V443 M288 451 L285 448 M312 451 L315 448" fill="none" stroke="#F0D57A" stroke-width="1.2" stroke-linecap="round" stroke-opacity=".7"/>' +
+        '<path d="M271 486 Q284 479 300 484 Q316 478 329 486" fill="none" stroke="#F0D57A" stroke-width="1.5" stroke-linecap="round" stroke-opacity=".7"/>' +
+        '<circle cx="300" cy="471" r="7" fill="#F8F5EE"/>' +
+        '<path d="M261 486 L339 486 L328 508 L272 508 Z" fill="rgba(8,27,38,.92)" stroke="#E2C05B" stroke-width="1.9" stroke-linejoin="round"/>' +
+        '<path d="M267 495 H333 M279 508 L276 519 M321 508 L324 519" fill="none" stroke="#E2C05B" stroke-width="1.3" stroke-linecap="round" stroke-opacity=".65"/>' +
+      '</g>' +
+    '</svg>';
+
+  /* ======================================================================
+     3. Contenido de la novena
+     ====================================================================== */
+  var SLIDES = [];
+  function addSlide(o) {
+    o.index = SLIDES.length;
+    SLIDES.push(o);
+    return o;
+  }
+
+  /* ---------- Portada ---------- */
+  addSlide({
+    id: 'cover', group: 'inicio', layout: 'cover', title: 'Portada', label: 'Portada: Novena de Aguinaldos, Día 9 (24 de diciembre)',
+    html:
+      '<div class="cover-grid">' +
+        '<div class="cover-copy">' +
+          '<p class="cover-eyebrow anim">Tradición colombiana · Nochebuena</p>' +
+          '<h1 class="cover-title anim"><span>Novena de</span><span class="cover-title-line2">Aguinaldos</span></h1>' +
+          '<div class="cover-rule anim" aria-hidden="true"></div>' +
+          '<p class="cover-day anim"><span class="gold">Día 9</span> <span class="paren">(</span>24 de diciembre<span class="paren">)</span></p>' +
+          '<p class="cover-lead anim">La noche ha cerrado en Belén y el Niño está por nacer. Recemos juntos, cantemos los gozos y recibamos la Navidad con alegría.</p>' +
+          '<div class="cover-actions anim">' +
+            '<button type="button" class="cta" data-go="daily-1">Comenzar la novena ' + ARROW_RIGHT + '</button>' +
+            '<span class="cover-hint"><span class="hint-desktop">Usa <kbd>←</kbd> <kbd>→</kbd> o <kbd>Espacio</kbd> para avanzar</span><span class="hint-mobile">Desliza para avanzar</span></span>' +
+          '</div>' +
+        '</div>' +
+        '<div class="cover-art-wrap anim">' + HERO_ART + '</div>' +
+      '</div>'
+  });
+
+  /* ---------- 1. Oración para todos los días ---------- */
+  addSlide({
+    id: 'daily-1', group: 'diaria', layout: 'prayer', title: 'Oración para todos los días', kicker: 'Oración para todos los días · 1 de 2',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Oración para todos los días · 1 de 2</div></div><h2 class="slide-title anim">Oración para todos los días</h2><div class="title-rule anim" aria-hidden="true"></div></header>' +
+      prayerBlock([
+        'Benignísimo Dios de infinita caridad, que tanto amasteis a los hombres, que les disteis en vuestro Hijo la prenda de vuestro amor, para que hecho hombre en las entrañas de una Virgen naciese en un pesebre para nuestra salud y remedio; yo, en nombre de todos los mortales, os doy infinitas gracias por tan soberano beneficio.'
+      ])
+  });
+  addSlide({
+    id: 'daily-2', group: 'diaria', layout: 'prayer', title: 'Oración para todos los días', label: 'Oración para todos los días, continuación',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Oración para todos los días · 2 de 2</div></div></header>' +
+      prayerBlock([
+        'En retorno de él os ofrezco la pobreza, humildad y demás virtudes de vuestro Hijo humanado, suplicándoos por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongáis nuestros corazones con humildad profunda, con amor encendido, con tal desprecio de todo lo terreno, para que Jesús recién nacido tenga en ellos su cuna y more eternamente. ' + amen()
+      ]) +
+      callout(3, 'Se reza tres veces el Gloria al Padre.', 'Gloria al Padre, y al Hijo, y al Espíritu Santo.')
+  });
+
+  /* ---------- 2. Consideración del Día 9 ---------- */
+  addSlide({
+    id: 'cons-1', group: 'consideracion', layout: 'prayer', title: 'Consideración del Día 9',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Consideración · Día 9 · 24 de diciembre · 1 de 5</div></div><h2 class="slide-title anim">Consideración del Día 9</h2><div class="title-rule anim" aria-hidden="true"></div></header>' +
+      prayerBlock([
+        'La noche ha cerrado del todo en las campiñas de Belén. Desechados por los hombres, y viéndose sin abrigo, María y José han salido de la inhospitalaria población y se han refugiado en una gruta que se encontraba al pie de la colina.',
+        'Seguía a la reina de los ángeles el jumento que le había servido de humilde cabalgadura durante el viaje, y en aquella cueva hallaron un manso buey, dejado allí probablemente por alguno de los caminantes que habían ido a buscar hospedaje en la ciudad.'
+      ])
+  });
+  addSlide({
+    id: 'cons-2', group: 'consideracion', layout: 'prayer', title: 'Consideración del Día 9', label: 'Consideración del Día 9, continuación 1',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Consideración · Día 9 · 2 de 5</div></div></header>' +
+      prayerBlock([
+        'El Divino Niño, desconocido por sus criaturas racionales, va a tener que acudir a los irracionales para que calienten con su tibio aliento la atmósfera helada de esa noche de invierno, y le manifiesten con esto y con su humilde actitud el respeto y la adoración que le había negado Belén.',
+        'La rojiza linterna que José tiene en la mano ilumina tenuemente ese pobrísimo recinto, ese pesebre lleno de paja que es figura profética de las maravillas del altar, y de la íntima y prodigiosa unión eucarística que Jesús ha de contraer con los hombres. María está en oración en medio de la gruta, y así van pasando silenciosamente las horas de esa noche llena de misterio.'
+      ])
+  });
+  addSlide({
+    id: 'cons-3', group: 'consideracion', layout: 'prayer', title: 'Consideración del Día 9', label: 'Consideración del Día 9, continuación 2',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Consideración · Día 9 · 3 de 5</div></div></header>' +
+      prayerBlock([
+        'Pero ha llegado la medianoche, y de repente vemos dentro de ese pesebre, poco antes vacío, al divino Niño esperado, vaticinado, deseado durante cuatro mil años con inefable anhelo. A sus pies se postra su Santísima Madre, en los transportes de una adoración de la cual nada puede dar idea.',
+        'José también se acerca y le rinde el homenaje con que inaugura su misterioso e imponderable oficio de padre adoptivo del Redentor de los hombres. La multitud de ángeles que descienden de los cielos a contemplar esa maravilla sin par dejan estallar su alegría y hacen vibrar en los aires las armonías de ese Gloria in Excelsis que es el eco de la adoración que se produce en torno del Altísimo, hecha perceptible por un instante a los oídos de la pobre Tierra.'
+      ])
+  });
+  addSlide({
+    id: 'cons-4', group: 'consideracion', layout: 'prayer', title: 'Consideración del Día 9', label: 'Consideración del Día 9, continuación 3',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Consideración · Día 9 · 4 de 5</div></div></header>' +
+      prayerBlock([
+        'Convocados por ellos, vienen en tropel los pastores de la comarca a adorar al recién nacido y presentarle sus humildes ofrendas. Ya brilla en oriente la misteriosa estrella de Jacob, y ya se pone en marcha hacia Belén la caravana espléndida de los Reyes Magos, que dentro de pocos días vendrán a depositar a los pies del Divino Niño el oro, el incienso y la mirra, que son símbolos de la caridad, la adoración y la mortificación.',
+        '¡Oh adorado Niño! Nosotros también, los que hemos hecho esta novena para prepararnos al día de vuestra Navidad, queremos ofreceros nuestra pobre adoración.'
+      ])
+  });
+  addSlide({
+    id: 'cons-5', group: 'consideracion', layout: 'prayer', title: 'Consideración del Día 9', label: 'Consideración del Día 9, continuación 4',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Consideración · Día 9 · 5 de 5</div></div></header>' +
+      prayerBlock([
+        '¡No la rechacéis! <span class="accent">¡Ven a nuestras almas, venid a nuestros corazones llenos de amor!</span> Encended en ellos la devoción a vuestra santa infancia, no intermitente y solo circunscrita al tiempo de vuestra Navidad, sino siempre y en todos los tiempos; devoción que fielmente practicada y celosamente propagada nos conduzca a la vida eterna, librándonos del pecado y sembrando en nosotros todas las virtudes cristianas.'
+      ], 'emphatic') +
+      '<div class="final-ornament anim" aria-hidden="true">' + STAR_SMALL + '</div>'
+  });
+
+  /* ---------- 3. Oración a la Santísima Virgen ---------- */
+  addSlide({
+    id: 'virgen-1', group: 'virgen', layout: 'prayer', title: 'Oración a la Santísima Virgen',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Oración a la Santísima Virgen · 1 de 2</div></div><h2 class="slide-title anim">Oración a la Santísima Virgen</h2><div class="title-rule anim" aria-hidden="true"></div></header>' +
+      prayerBlock([
+        'Soberana María, que por vuestras grandes virtudes y especialmente por vuestra humildad, merecisteis que todo un Dios os escogiese por Madre suya. Os suplico que vos misma preparéis y dispongáis mi alma, y la de todos los que en este tiempo hicieren esta novena, para el nacimiento espiritual de vuestro adorado Hijo.'
+      ])
+  });
+  addSlide({
+    id: 'virgen-2', group: 'virgen', layout: 'prayer', title: 'Oración a la Santísima Virgen', label: 'Oración a la Santísima Virgen, continuación',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Oración a la Santísima Virgen · 2 de 2</div></div></header>' +
+      prayerBlock([
+        '¡Oh dulcísima Madre! Comunicadme algo del profundo recogimiento y divina ternura con que le aguardasteis vos, para que nos hagáis menos indignos de verle, amarle y adorarle por toda la eternidad. ' + amen()
+      ]) +
+      callout(3, 'Se rezan tres Avemarías.', 'Tres veces el Ave María, con el corazón puesto en María.')
+  });
+
+  /* ---------- 4. Oración a San José ---------- */
+  addSlide({
+    id: 'jose-1', group: 'jose', layout: 'prayer', title: 'Oración a San José',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Oración a San José</div></div><h2 class="slide-title anim">Oración a San José</h2><div class="title-rule anim" aria-hidden="true"></div></header>' +
+      prayerBlock([
+        '¡Oh santísimo José, esposo de María y padre adoptivo de Jesús! Infinitas gracias doy a Dios porque os escogió para tan soberanos misterios y os adornó con todos los dones proporcionados a tan excelente grandeza.',
+        'Os ruego, por el amor que tuvisteis al Divino Niño, me abracéis en fervoroso deseo de verle y recibirle sacramentalmente, mientras en su divina esencia le veo y le gozo en el cielo. ' + amen()
+      ]) +
+      callout(3, 'Se reza un Padre Nuestro, un Ave María y un Gloria.', 'Tres oraciones para cerrar junto a San José.')
+  });
+
+  /* ---------- 5. Gozos · Aspiraciones para la venida del Niño Dios (13 diapositivas) ---------- */
+  var GOZO_TITULO = '<span class="gozo-heading-main">Gozos</span> <span class="gozo-dash">—</span> Aspiraciones para la venida del Niño Dios';
+  var CORO_GOZO = 'Dulce Jesús mío, mi Niño adorado,<br><strong>¡Ven a nuestras almas!<br>¡Ven, no tardes tanto!</strong>';
+  var CORO_GOZO_RESPUESTA = '<strong>¡Ven a nuestras almas!<br>¡Ven, no tardes tanto!</strong>';
+  var GOZOS = [
+    { etiqueta: 'Coro de apertura', coroLabel: 'Coro de apertura · Todos responden', coro: CORO_GOZO_RESPUESTA, lineas: ['Dulce Jesús mío,', 'mi Niño adorado,'] },
+    { etiqueta: 'Estrofa 2', lineas: ['¡Oh Sapiencia suma del Dios soberano,', 'que a infantil alcance te rebajas sacro!', '¡Oh Divino Niño, ven para enseñarnos', 'la prudencia que hace verdaderos sabios!'] },
+    { etiqueta: 'Estrofa 3', lineas: ['¡Oh, Adonaí potente, que a Moisés hablando,', 'de Israel al pueblo diste los mandatos!', '¡Ah, ven prontamente para rescatarnos,', 'y que un niño débil muestre fuerte brazo!'] },
+    { etiqueta: 'Estrofa 4', lineas: ['¡Oh raíz sagrada de José, que en lo alto', 'presentas al orbe tu fragante nardo!', '¡Dulcísimo Niño que has sido llamado', 'lirio de los valles, bella flor del campo!'] },
+    { etiqueta: 'Estrofa 5', lineas: ['Llave de David que abre al desterrado', 'las cerradas puertas del regio palacio:', '¡sácanos, oh Niño, con tu blanca mano,', 'de la cárcel triste que labró el pecado!'] },
+    { etiqueta: 'Estrofa 6', lineas: ['¡Oh lumbre de Oriente, Sol de eternos rayos,', 'que entre las tinieblas tu esplendor veamos!', 'Niño tan precioso, dicha del cristiano,', 'luzca la sonrisa de tus dulces labios.'] },
+    { etiqueta: 'Estrofa 7', lineas: ['Espejo sin mancha, Santo de los santos,', 'sin igual imagen del Dios soberano:', '¡borra nuestras culpas, salva al desterrado', 'y en forma de Niño da al mísero amparo!'] },
+    { etiqueta: 'Estrofa 8', lineas: ['Rey de las naciones, Emmanuel preclaro,', 'de Israel anhelo, Pastor del rebaño:', '¡Niño que apacientas, con suave cayado,', 'ya la oveja arisca, ya el cordero manso!'] },
+    { etiqueta: 'Estrofa 9', lineas: ['¡Ábranse los cielos y llueva de lo alto', 'bienhechor rocío como riego santo!', '¡Ven, hermoso Niño, ven, Dios humanado!', '¡Luce, hermosa estrella! ¡Brota, flor del campo!'] },
+    { etiqueta: 'Estrofa 10', lineas: ['Ven, que ya María previene sus brazos,', 'do su Niño vean en tiempo cercano.', 'Ven, que ya José, con anhelo sacro,', 'se dispone a hacerse de tu amor sagrario.'] },
+    { etiqueta: 'Estrofa 11', lineas: ['¡Del débil auxilio, del doliente amparo,', 'consuelo del triste, luz del desterrado!', '¡Vida de mi vida, mi dueño adorado,', 'mi constante amigo, mi divino hermano!'] },
+    { etiqueta: 'Estrofa 12', lineas: ['¡Véante mis ojos, de ti enamorados!', '¡Bese ya tus plantas! ¡Bese ya tus manos!', 'Prosternado en tierra te tiendo los brazos,', 'y aún más que mis frases, te dice mi llanto.'] },
+    { etiqueta: 'Cierre final', coroLabel: 'Coro final · Todos responden', lineas: ['Ven, Salvador nuestro,', 'por quien suspiramos;'] }
+  ];
+  GOZOS.forEach(function (g, i) {
+    var n = i + 1;
+    var coro = g.coro || CORO_GOZO;
+    addSlide({
+      id: 'gozo-' + n, group: 'gozos', layout: 'gozo', title: 'Gozos — Aspiraciones para la venida del Niño Dios',
+      label: 'Gozos, ' + n + ' de 13: ' + g.etiqueta,
+      html:
+        '<div class="gozo-top anim">' +
+          '<div class="gozo-heading">' + GOZO_TITULO + '</div>' +
+          '<div class="gozo-count" aria-label="' + n + ' de 13"><span class="gozo-count-now">' + n + '</span><span class="gozo-count-sep">/</span><span>13</span></div>' +
+        '</div>' +
+        '<div class="gozo-grid">' +
+          '<div class="gozo-stanza anim">' +
+            '<div class="gozo-label">' + g.etiqueta + '</div>' +
+            '<p class="gozo-lines">' + g.lineas.join('<br>') + '</p>' +
+          '</div>' +
+          '<div class="coro-gold anim">' +
+            '<div class="coro-gold-label">' + (g.coroLabel || 'Coro · Todos responden') + '</div>' +
+            '<p class="coro-gold-lines">' + coro + '</p>' +
+          '</div>' +
+        '</div>'
+    });
+  });
+
+  /* ---------- 6. Oración al Niño Jesús ---------- */
+  addSlide({
+    id: 'child-1', group: 'nino', layout: 'prayer', title: 'Oración al Niño Jesús',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Oración al Niño Jesús · 1 de 2</div></div><h2 class="slide-title anim">Oración al Niño Jesús</h2><div class="title-rule anim" aria-hidden="true"></div></header>' +
+      prayerBlock([
+        'Acordaos, ¡oh dulcísimo Niño Jesús!, que dijisteis a la venerable Margarita del Santísimo Sacramento, y en persona suya a todos vuestros devotos, estas palabras tan consoladoras para nuestra pobre humanidad agobiada y doliente: <span class="promise">«Todo lo que quieras pedir, pídelo por los méritos de mi infancia y nada te será negado».</span>',
+        'Llenos de confianza en vos, ¡oh Jesús!, que sois la misma verdad, venimos a exponeros toda nuestra miseria. Ayúdanos a llevar una vida santa, para conseguir una eternidad bienaventurada.'
+      ])
+  });
+  addSlide({
+    id: 'child-2', group: 'nino', layout: 'prayer', title: 'Oración al Niño Jesús', label: 'Oración al Niño Jesús, continuación',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Oración al Niño Jesús · 2 de 2</div></div></header>' +
+      prayerBlock([
+        'Concédenos por los méritos infinitos de vuestra Encarnación y de vuestra infancia, la gracia de la cual necesitamos tanto. Nos entregamos a vos, ¡oh Niño omnipotente!, seguros de que no quedará frustrada nuestra esperanza, y de que, en virtud de vuestra divina promesa, acogeréis y despacharéis favorablemente nuestra súplica. ' + amen()
+      ]) +
+      callout(3, 'Se rezan tres Glorias al Padre.', 'Tres veces, para cerrar esta oración con el corazón agradecido.')
+  });
+
+  /* ---------- 7. Villancicos (videos con letra) ---------- */
+  /* YouTube exige un Referer válido para reproducir videos incrustados. Abierto como file://
+     no se envía Referer y el reproductor devuelve "Error 153"; por eso, en local mostramos
+     una portada que abre el video en YouTube y explicamos cómo servirlo por http://. */
+  var CAN_EMBED = (window.location.protocol === 'http:' || window.location.protocol === 'https:');
+  var VILLANCICOS = [
+    { id: 'tutaina', title: 'Tutaina', meta: 'Video con letra', cue: 'Los pastores de Belén…', video: 'XdEASoDVMGk' },
+    { id: 'campana', title: 'Campana sobre campana', meta: 'Video con letra', cue: 'Belén, campanas de Belén…', video: 'cbhm9mENbPI' },
+    { id: 'nanita', title: 'A la nanita nana', meta: 'Video con letra', cue: 'Mi Jesús tiene sueño…', video: 'Hl8MGUdOZq4' },
+    { id: 'burrito', title: 'Mi burrito sabanero', meta: 'Video con letra', cue: 'Voy camino de Belén…', video: 'qYnAKh76NvY' },
+    { id: 'nochepaz', title: 'Noche de paz', meta: 'Video con letra', cue: 'Todo duerme en derredor…', video: 'SF47MzYs_l4' }
+  ];
+
+  addSlide({
+    id: 'songs-menu', group: 'villancicos', layout: 'songs-menu', title: 'Villancicos de Navidad',
+    html:
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Villancicos · Canta con nosotros</div></div><h2 class="slide-title anim">Villancicos de Navidad</h2><div class="title-rule anim" aria-hidden="true"></div></header>' +
+      '<p class="songs-intro anim">Elige un villancico para verlo y cantarlo con su letra.</p>' +
+      '<div class="song-grid">' +
+        VILLANCICOS.map(function (s, i) {
+          return '<button type="button" class="song-card anim" data-go="song-' + s.id + '">' +
+            '<span class="song-num">' + String(i + 1).padStart(2, '0') + '</span>' +
+            '<span class="song-card-main"><span class="song-meta">' + s.meta + '</span><span class="song-name">' + s.title + '</span><span class="song-cue">«' + s.cue + '»</span></span>' +
+            '<span class="song-arrow" aria-hidden="true">' + ARROW_RIGHT + '</span>' +
+          '</button>';
+        }).join('') +
+      '</div>'
+  });
+
+  VILLANCICOS.forEach(function (song) {
+    var watchUrl = 'https://www.youtube.com/watch?v=' + song.video;
+    var player;
+    if (CAN_EMBED) {
+      player =
+        '<iframe src="https://www.youtube.com/embed/' + song.video + '?rel=0&modestbranding=1&playsinline=1&color=white" ' +
+          'title="' + esc(song.title) + ' — villancico con letra" loading="lazy" ' +
+          'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+    } else {
+      player =
+        '<a class="video-poster" href="' + watchUrl + '" target="_blank" rel="noopener noreferrer" aria-label="Ver ' + esc(song.title) + ' con letra en YouTube">' +
+          '<img src="https://i.ytimg.com/vi/' + song.video + '/hqdefault.jpg" alt="" loading="lazy">' +
+          '<span class="video-poster-shade" aria-hidden="true"></span>' +
+          '<span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M8 5v14l11-7z"/></svg></span>' +
+          '<span class="video-poster-label">Ver en YouTube</span>' +
+        '</a>';
+    }
+    addSlide({
+      id: 'song-' + song.id, group: 'villancicos', songId: song.id, layout: 'video',
+      title: song.title, label: 'Video: ' + song.title + ' con letra',
+      html:
+        '<header class="slide-head">' +
+          '<div class="head-top"><div class="kicker anim">Villancicos · ' + song.title + '</div><div class="head-action anim">' + MENU_LINK + '</div></div>' +
+          '<h2 class="slide-title anim">' + song.title + '</h2><div class="title-rule anim" aria-hidden="true"></div>' +
+        '</header>' +
+        '<div class="video-wrap anim">' +
+          '<div class="video-frame">' +
+            '<div class="video-ratio">' + player + '</div>' +
+          '</div>' +
+          '<p class="video-caption"><span class="star">✦</span> ' + song.title + ' · Letra en el video <span class="star">✦</span></p>' +
+          (CAN_EMBED ? '' : '<p class="video-note">Para verlo incrustado aquí, abre la novena desde <code>http://localhost</code> con <code>./abrir_novena.sh</code>. YouTube bloquea la reproducción incrustada cuando el archivo se abre directo del disco (Error 153).</p>') +
+        '</div>'
+    });
+  });
+
+  /* ======================================================================
+     4. Secciones para el drawer
+     ====================================================================== */
+  var SECTIONS = [
+    { group: 'inicio', num: '01', title: 'Portada', meta: 'Día 9 · 24 de diciembre', go: 'cover' },
+    { group: 'diaria', num: '02', title: 'Oración para todos los días', meta: '2 diapositivas · Gloria al Padre', go: 'daily-1' },
+    { group: 'consideracion', num: '03', title: 'Consideración del Día 9', meta: '5 diapositivas', go: 'cons-1' },
+    { group: 'virgen', num: '04', title: 'Oración a la Santísima Virgen', meta: '2 diapositivas · 3 Avemarías', go: 'virgen-1' },
+    { group: 'jose', num: '05', title: 'Oración a San José', meta: 'Con Padre Nuestro, Ave María y Gloria', go: 'jose-1' },
+    { group: 'gozos', num: '06', title: 'Gozos', meta: '13 diapositivas · Aspiraciones para la venida del Niño Dios', go: 'gozo-1' },
+    { group: 'nino', num: '07', title: 'Oración al Niño Jesús', meta: '2 diapositivas', go: 'child-1' },
+    { group: 'villancicos', num: '08', title: 'Villancicos', meta: '5 videos con letra', go: 'songs-menu', children: VILLANCICOS.map(function (s, i) { return { title: s.title, go: 'song-' + s.id, songId: s.id, num: String(i + 1).padStart(2, '0') }; }) }
+  ];
+
+  function buildDrawer() {
+    var nav = document.getElementById('drawerNav');
+    var CH = '<span class="drawer-chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span>';
+    var html = SECTIONS.map(function (sec) {
+      var group = '<div class="drawer-group" data-group-wrap="' + sec.group + '">' +
+        '<button type="button" class="drawer-item" data-group="' + sec.group + '" data-go="' + sec.go + '">' +
+          '<span class="drawer-num">' + sec.num + '</span>' +
+          '<span class="drawer-body"><span class="drawer-item-title">' + sec.title + '</span><span class="drawer-item-meta">' + sec.meta + '</span></span>' + CH +
+        '</button>';
+      if (sec.children && sec.children.length) {
+        group += '<div class="drawer-sub">' + sec.children.map(function (c) {
+          return '<button type="button" class="drawer-subitem" data-go="' + c.go + '"' + (c.songId ? ' data-song="' + c.songId + '"' : ' data-sub="' + c.go + '"') + '>' +
+            '<span class="drawer-subnum">' + c.num + '</span><span>' + c.title + '</span></button>';
+        }).join('') + '</div>';
+      }
+      return group + '</div>';
+    }).join('');
+    nav.innerHTML = html;
+  }
+
+  /* ======================================================================
+     5. Referencias DOM y estado
+     ====================================================================== */
+  var $ = function (id) { return document.getElementById(id); };
+  var slidesEl = $('slides');
+  var drawer = $('drawer');
+  var drawerNav = $('drawerNav');
+  var drawerBackdrop = $('drawerBackdrop');
+  var menuBtn = $('menuBtn');
+  var drawerClose = $('drawerClose');
+  var prevBtn = $('prevBtn');
+  var nextBtn = $('nextBtn');
+  var fontDownBtn = $('fontDownBtn');
+  var fontUpBtn = $('fontUpBtn');
+  var snowBtn = $('snowBtn');
+  var fullscreenBtn = $('fullscreenBtn');
+  var progress = $('progress');
+  var progressBar = $('progressBar');
+  var curNum = $('curNum');
+  var totalNum = $('totalNum');
+  var liveRegion = $('liveRegion');
+  var toastEl = $('toast');
+  var scrollHint = $('scrollHint');
+  var stage = $('stage');
+  var snowCanvas = $('snow');
+  var topbar = $('topbar');
+  var dock = $('dock');
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var current = 0;
+  var drawerOpen = false;
+  var lastFocusBeforeDrawer = null;
+  var toastTimer = null;
+  var slideEls = [];
+  var activeScroll = null;
+
+  var STORE = {
+    snow: 'novena.aguinaldos.snow',
+    font: 'novena.aguinaldos.fontScale'
+  };
+  function readStore(key) { try { return window.localStorage.getItem(key); } catch (e) { return null; } }
+  function writeStore(key, value) { try { window.localStorage.setItem(key, value); } catch (e) {} }
+
+  function slideById(id) {
+    for (var i = 0; i < SLIDES.length; i++) if (SLIDES[i].id === id) return i;
+    return -1;
+  }
+  function isTypingTarget(el) {
+    return !!(el && el.closest && el.closest('input, textarea, select, [contenteditable="true"]'));
+  }
+  function isControlTarget(el) {
+    return !!(el && el.closest && el.closest('button, a, [role="button"], summary'));
+  }
+  function setInert(el, state) {
+    if (!el) return;
+    if ('inert' in el) el.inert = state;
+    if (state) el.setAttribute('aria-hidden', 'true'); else el.removeAttribute('aria-hidden');
+  }
+
+  /* ======================================================================
+     6. Render de diapositivas
+     ====================================================================== */
+  function renderSlides() {
+    slidesEl.innerHTML = SLIDES.map(function (s, i) {
+      return '<section class="slide layout-' + s.layout + '" id="slide-' + s.id + '" data-index="' + i + '" aria-hidden="true" aria-label="' + esc(s.label || s.title || s.id) + '">' +
+        '<div class="slide-scroll"><div class="slide-inner">' + s.html + '</div></div></section>';
+    }).join('');
+    slideEls = Array.prototype.slice.call(slidesEl.querySelectorAll('.slide'));
+    Array.prototype.forEach.call(slidesEl.querySelectorAll('.video-poster img'), function (img) {
+      img.addEventListener('error', function () { img.style.visibility = 'hidden'; });
+    });
+    slideEls.forEach(function (el) {
+      var anims = Array.prototype.slice.call(el.querySelectorAll('.anim'));
+      anims.forEach(function (a, idx) { a.style.setProperty('--delay', Math.min(idx * 75, 480) + 'ms'); });
+      el.addEventListener('scroll', updateScrollHint, { passive: true });
+      el.querySelector('.slide-scroll').addEventListener('scroll', updateScrollHint, { passive: true });
+    });
+    totalNum.textContent = String(SLIDES.length).padStart(2, '0');
+    progress.setAttribute('aria-valuemax', String(SLIDES.length));
+    activeScroll = slideEls[current].querySelector('.slide-scroll');
+  }
+
+  /* ======================================================================
+     7. Navegación
+     ====================================================================== */
+  function updateDrawerState() {
+    var s = SLIDES[current];
+    var items = drawerNav.querySelectorAll('.drawer-item');
+    Array.prototype.forEach.call(items, function (el) {
+      var on = el.getAttribute('data-group') === s.group;
+      el.classList.toggle('is-current', on);
+      if (on) el.setAttribute('aria-current', 'page'); else el.removeAttribute('aria-current');
+    });
+    var subs = drawerNav.querySelectorAll('.drawer-subitem');
+    Array.prototype.forEach.call(subs, function (el) {
+      var song = el.getAttribute('data-song');
+      var sub = el.getAttribute('data-sub');
+      var on = (song && s.songId === song) || (sub && s.id === sub);
+      el.classList.toggle('is-current', !!on);
+      if (on) el.setAttribute('aria-current', 'page'); else el.removeAttribute('aria-current');
+    });
+  }
+
+  function updateScrollHint() {
+    if (!activeScroll) { scrollHint.classList.remove('is-visible'); return; }
+    var scrollable = activeScroll.scrollHeight - activeScroll.clientHeight > 10;
+    var atBottom = activeScroll.scrollTop + activeScroll.clientHeight >= activeScroll.scrollHeight - 14;
+    var visible = scrollable && !atBottom && !drawerOpen;
+    scrollHint.classList.toggle('is-visible', visible);
+  }
+
+  function updateChrome(opts) {
+    var s = SLIDES[current];
+    var total = SLIDES.length;
+    var n = current + 1;
+    curNum.textContent = String(n).padStart(2, '0');
+    progressBar.style.transform = 'scaleX(' + (n / total) + ')';
+    progress.setAttribute('aria-valuenow', String(n));
+    progress.setAttribute('aria-valuetext', 'Diapositiva ' + n + ' de ' + total + ': ' + (s.label || s.title || ''));
+    prevBtn.disabled = current === 0;
+    nextBtn.disabled = current === total - 1;
+    document.body.classList.toggle('on-cover', current === 0);
+    document.title = 'Novena de Aguinaldos · Día 9 (24 de diciembre)' + (current === 0 ? '' : ' — ' + (s.title || ''));
+    updateDrawerState();
+    if (!opts || !opts.silent) {
+      liveRegion.textContent = 'Diapositiva ' + n + ' de ' + total + '. ' + (s.label || s.title || '');
+    }
+    try {
+      if (window.history && window.history.replaceState) window.history.replaceState(null, '', '#' + s.id);
+    } catch (e) {}
+  }
+
+  function goTo(index, opts) {
+    opts = opts || {};
+    var target = Math.max(0, Math.min(SLIDES.length - 1, index));
+    var changed = target !== current;
+    current = target;
+    slideEls.forEach(function (el, i) {
+      el.classList.toggle('is-active', i === current);
+      el.classList.toggle('is-prev', i < current);
+      el.classList.toggle('is-next', i > current);
+      el.setAttribute('aria-hidden', i === current ? 'false' : 'true');
+      if ('inert' in el) el.inert = i !== current;
+    });
+    activeScroll = slideEls[current].querySelector('.slide-scroll');
+    if (changed || opts.resetScroll !== false) activeScroll.scrollTop = 0;
+    updateChrome(opts);
+    updateScrollHint();
+    requestAnimationFrame(updateScrollHint);
+  }
+  function goToId(id, opts) {
+    var idx = slideById(id);
+    if (idx >= 0) goTo(idx, opts);
+  }
+  function goNext() { if (current < SLIDES.length - 1) goTo(current + 1); }
+  function goPrev() { if (current > 0) goTo(current - 1); }
+
+  /* ======================================================================
+     8. Drawer
+     ====================================================================== */
+  function openDrawer() {
+    if (drawerOpen) return;
+    drawerOpen = true;
+    lastFocusBeforeDrawer = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    document.body.classList.add('drawer-open');
+    drawer.setAttribute('aria-hidden', 'false');
+    drawerBackdrop.setAttribute('aria-hidden', 'false');
+    if ('inert' in drawer) drawer.inert = false;
+    menuBtn.setAttribute('aria-expanded', 'true');
+    setInert(stage, true); setInert(topbar, true); setInert(dock, true);
+    updateScrollHint();
+    var currentEl = drawerNav.querySelector('.is-current');
+    if (currentEl) {
+      // Prioriza la canción o subsección activa; si no, el grupo activo.
+      var subs = drawerNav.querySelectorAll('.drawer-subitem.is-current');
+      if (subs.length) currentEl = subs[0];
+    }
+    requestAnimationFrame(function () {
+      if (!drawerOpen) return;
+      if (currentEl) {
+        try { currentEl.scrollIntoView({ block: 'center' }); } catch (e) { currentEl.scrollIntoView(); }
+        currentEl.focus({ preventScroll: true });
+      } else {
+        drawerClose.focus({ preventScroll: true });
+      }
+    });
+  }
+  function closeDrawer(opts) {
+    opts = opts || {};
+    if (!drawerOpen) return;
+    drawerOpen = false;
+    document.body.classList.remove('drawer-open');
+    drawer.setAttribute('aria-hidden', 'true');
+    drawerBackdrop.setAttribute('aria-hidden', 'true');
+    if ('inert' in drawer) drawer.inert = true;
+    menuBtn.setAttribute('aria-expanded', 'false');
+    setInert(stage, false); setInert(topbar, false); setInert(dock, false);
+    updateScrollHint();
+    if (opts.restoreFocus !== false && lastFocusBeforeDrawer && typeof lastFocusBeforeDrawer.focus === 'function') {
+      lastFocusBeforeDrawer.focus({ preventScroll: true });
+    }
+    lastFocusBeforeDrawer = null;
+  }
+  function drawerFocusables() {
+    return Array.prototype.slice.call(drawer.querySelectorAll('button:not([disabled]), [href], input, textarea, select, [tabindex]:not([tabindex="-1"])')).filter(function (el) {
+      return el.offsetParent !== null || el === document.activeElement;
+    });
+  }
+
+  /* ======================================================================
+     9. Toast, tamaño de letra, pantalla completa
+     ====================================================================== */
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-visible');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('is-visible'); }, 2200);
+  }
+
+  var textScale = 1;
+  var MIN_SCALE = 0.8, MAX_SCALE = 1.6, SCALE_STEP = 0.1;
+  function applyTextScale(scale, opts) {
+    scale = Math.round(Math.max(MIN_SCALE, Math.min(MAX_SCALE, scale)) * 10) / 10;
+    textScale = scale;
+    document.documentElement.style.setProperty('--text-scale', scale.toFixed(2));
+    fontDownBtn.disabled = scale <= MIN_SCALE + 0.001;
+    fontUpBtn.disabled = scale >= MAX_SCALE - 0.001;
+    writeStore(STORE.font, String(scale));
+    if (opts && opts.announce) showToast('Tamaño de texto: ' + Math.round(scale * 100) + ' %');
+    if (opts && opts.updateHint !== false) {
+      requestAnimationFrame(updateScrollHint);
+      setTimeout(updateScrollHint, 80);
+    }
+  }
+  function nudgeText(dir) {
+    applyTextScale(textScale + dir * SCALE_STEP, { announce: true });
+  }
+
+  function fsElement() {
+    return document.fullscreenElement || document.webkitFullscreenElement || document.msFullscreenElement || null;
+  }
+  function syncFullscreenUI() {
+    var on = !!fsElement();
+    document.body.classList.toggle('is-fullscreen', on);
+    fullscreenBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    fullscreenBtn.setAttribute('aria-label', on ? 'Salir de pantalla completa' : 'Activar pantalla completa');
+    fullscreenBtn.title = (on ? 'Salir de pantalla completa' : 'Pantalla completa') + ' (F)';
+  }
+  function toggleFullscreen() {
+    var el = document.documentElement;
+    var on = fsElement();
+    var isiOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (!on) {
+      var req = el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen;
+      if (!req) {
+        if (isiOS) showToast('En iPhone, usa AirPlay o «Pantalla completa» desde Compartir.');
+        else showToast('Este navegador no permite pantalla completa.');
+        return;
+      }
+      try {
+        var result = req.call(el);
+        if (result && typeof result.catch === 'function') {
+          result.catch(function () { showToast(isiOS ? 'En iPhone, usa AirPlay o «Pantalla completa» desde Compartir.' : 'No se pudo activar la pantalla completa.'); });
+        }
+      } catch (e) {
+        showToast('No se pudo activar la pantalla completa.');
+      }
+    } else {
+      var exit = document.exitFullscreen || document.webkitExitFullscreen || document.msExitFullscreen;
+      if (exit) {
+        try { var r = exit.call(document); if (r && typeof r.catch === 'function') r.catch(function () {}); } catch (e) {}
+      }
+    }
+  }
+
+  /* ======================================================================
+     10. Nieve discreta en canvas
+     ====================================================================== */
+  var snowCtx = snowCanvas.getContext('2d');
+  var snowFlakes = [];
+  var snowRaf = null;
+  var snowLast = 0;
+  var snowOn = true;
+  var snowW = 0, snowH = 0, snowDpr = 1;
+
+  function resizeSnow() {
+    snowW = window.innerWidth || document.documentElement.clientWidth || 1280;
+    snowH = window.innerHeight || document.documentElement.clientHeight || 720;
+    snowDpr = Math.min(window.devicePixelRatio || 1, 2);
+    snowCanvas.width = Math.round(snowW * snowDpr);
+    snowCanvas.height = Math.round(snowH * snowDpr);
+    snowCtx.setTransform(snowDpr, 0, 0, snowDpr, 0, 0);
+    var target = Math.round((snowW * snowH) / 30000);
+    target = Math.max(26, Math.min(76, target));
+    if (reduceMotion && snowFlakes.length) target = Math.min(target, 28);
+    if (snowFlakes.length > target) snowFlakes.length = target;
+    while (snowFlakes.length < target) snowFlakes.push(makeFlake(true));
+  }
+  function makeFlake(anywhere) {
+    var depth = Math.random();
+    return {
+      x: Math.random() * snowW,
+      y: anywhere ? Math.random() * snowH : -12,
+      r: 0.7 + depth * 1.8,
+      vy: 7 + depth * 17,
+      drift: 5 + Math.random() * 12,
+      phase: Math.random() * Math.PI * 2,
+      swaySpeed: 0.35 + Math.random() * 0.55,
+      alpha: 0.18 + depth * 0.34,
+      gold: Math.random() < 0.26
+    };
+  }
+  function drawSnow(ts) {
+    snowRaf = null;
+    if (!snowOn) return;
+    if (!snowLast) snowLast = ts;
+    var dt = Math.min((ts - snowLast) / 1000, 0.05);
+    snowLast = ts;
+    snowCtx.clearRect(0, 0, snowW, snowH);
+    for (var i = 0; i < snowFlakes.length; i++) {
+      var f = snowFlakes[i];
+      f.phase += f.swaySpeed * dt;
+      f.y += f.vy * dt;
+      f.x += Math.sin(f.phase) * f.drift * dt + f.drift * 0.08 * dt;
+      if (f.y > snowH + 14) { f.y = -12; f.x = Math.random() * snowW; }
+      if (f.x < -14) f.x = snowW + 12; else if (f.x > snowW + 14) f.x = -12;
+      snowCtx.beginPath();
+      snowCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+      snowCtx.fillStyle = f.gold ? 'rgba(240, 213, 122, ' + f.alpha.toFixed(3) + ')' : 'rgba(248, 245, 238, ' + f.alpha.toFixed(3) + ')';
+      snowCtx.fill();
+    }
+    if (snowOn && !document.hidden) snowRaf = requestAnimationFrame(drawSnow);
+  }
+  function startSnow() {
+    if (snowRaf || !snowOn) return;
+    snowLast = 0;
+    snowRaf = requestAnimationFrame(drawSnow);
+  }
+  function stopSnow() {
+    if (snowRaf) cancelAnimationFrame(snowRaf);
+    snowRaf = null;
+    if (snowCtx) snowCtx.clearRect(0, 0, snowW, snowH);
+  }
+  function setSnow(on, opts) {
+    snowOn = !!on;
+    snowCanvas.classList.toggle('is-off', !snowOn);
+    snowBtn.setAttribute('aria-pressed', snowOn ? 'true' : 'false');
+    snowBtn.setAttribute('aria-label', snowOn ? 'Ocultar nieve' : 'Mostrar nieve');
+    writeStore(STORE.snow, snowOn ? '1' : '0');
+    if (snowOn) startSnow(); else stopSnow();
+    if (opts && opts.announce) showToast(snowOn ? 'Nieve activada' : 'Nieve desactivada');
+  }
+
+  /* ======================================================================
+     11. Eventos: botones, teclado, gestos, ciclo de vida
+     ====================================================================== */
+  function wireEvents() {
+    menuBtn.addEventListener('click', function (e) {
+      if (e.detail > 0) menuBtn.blur();
+      openDrawer();
+    });
+    drawerClose.addEventListener('click', function (e) {
+      closeDrawer({ restoreFocus: e.detail === 0 });
+      if (e.detail > 0 && document.activeElement && document.activeElement.blur) document.activeElement.blur();
+    });
+    drawerBackdrop.addEventListener('click', function () {
+      closeDrawer({ restoreFocus: false });
+      if (menuBtn.blur) menuBtn.blur();
+    });
+    prevBtn.addEventListener('click', function (e) { if (e.detail > 0) prevBtn.blur(); goPrev(); });
+    nextBtn.addEventListener('click', function (e) { if (e.detail > 0) nextBtn.blur(); goNext(); });
+    fontDownBtn.addEventListener('click', function (e) { if (e.detail > 0) fontDownBtn.blur(); nudgeText(-1); });
+    fontUpBtn.addEventListener('click', function (e) { if (e.detail > 0) fontUpBtn.blur(); nudgeText(1); });
+    snowBtn.addEventListener('click', function (e) { if (e.detail > 0) snowBtn.blur(); setSnow(!snowOn, { announce: true }); });
+    fullscreenBtn.addEventListener('click', function (e) { if (e.detail > 0) fullscreenBtn.blur(); toggleFullscreen(); });
+
+    // Cualquier elemento con data-go (portada, tarjetas de villancicos, drawer, enlaces de menú)
+    document.addEventListener('click', function (e) {
+      var trigger = e.target && e.target.closest ? e.target.closest('[data-go]') : null;
+      if (!trigger) return;
+      e.preventDefault();
+      var inDrawer = !!(trigger.closest && trigger.closest('#drawer'));
+      goToId(trigger.getAttribute('data-go'));
+      if (inDrawer) {
+        closeDrawer({ restoreFocus: e.detail === 0 });
+        if (e.detail > 0 && menuBtn.blur) menuBtn.blur();
+      } else if (e.detail > 0 && trigger.blur) {
+        trigger.blur();
+      }
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.defaultPrevented) return;
+      var key = e.key;
+      if (drawerOpen) {
+        if (key === 'Escape' || key === 'Esc') {
+          e.preventDefault();
+          closeDrawer();
+          return;
+        }
+        if (key === 'Tab') {
+          var f = drawerFocusables();
+          if (!f.length) return;
+          var first = f[0], last = f[f.length - 1];
+          if (e.shiftKey) {
+            if (document.activeElement === first || !drawer.contains(document.activeElement)) { e.preventDefault(); last.focus(); }
+          } else {
+            if (document.activeElement === last || !drawer.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+          }
+        }
+        return;
+      }
+      if (isTypingTarget(e.target)) return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+
+      var control = isControlTarget(e.target);
+      // Espacio y Enter sobre un botón/enlace deben activar ese control (comportamiento nativo).
+      if ((key === ' ' || key === 'Spacebar' || key === 'Enter') && control) return;
+
+      if (key === 'ArrowRight' || key === 'Right' || key === 'PageDown') { e.preventDefault(); goNext(); }
+      else if (key === 'ArrowLeft' || key === 'Left' || key === 'PageUp') { e.preventDefault(); goPrev(); }
+      else if (key === ' ' || key === 'Spacebar') { e.preventDefault(); if (e.shiftKey) goPrev(); else goNext(); }
+      else if (key === 'Home') { e.preventDefault(); goTo(0); }
+      else if (key === 'End') { e.preventDefault(); goTo(SLIDES.length - 1); }
+      else if (key === '+' || key === '=' || key === 'Add') { e.preventDefault(); nudgeText(1); }
+      else if (key === '-' || key === '_' || key === 'Subtract') { e.preventDefault(); nudgeText(-1); }
+      else if (key === 'f' || key === 'F') { e.preventDefault(); toggleFullscreen(); }
+      else if (key === 's' || key === 'S') { e.preventDefault(); setSnow(!snowOn, { announce: true }); }
+      else if (key === 'm' || key === 'M') { e.preventDefault(); openDrawer(); }
+    });
+
+    document.addEventListener('fullscreenchange', syncFullscreenUI);
+    document.addEventListener('webkitfullscreenchange', syncFullscreenUI);
+
+    // Gestos táctiles: swipe a la izquierda = siguiente; a la derecha = anterior.
+    var tStartX = 0, tStartY = 0, tStartTime = 0, tTracking = false;
+    stage.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1) { tTracking = false; return; }
+      var t = e.target;
+      if (t && t.closest && t.closest('textarea, input, select, [contenteditable="true"]')) { tTracking = false; return; }
+      tTracking = true;
+      tStartX = e.touches[0].clientX;
+      tStartY = e.touches[0].clientY;
+      tStartTime = Date.now();
+    }, { passive: true });
+    stage.addEventListener('touchend', function (e) {
+      if (!tTracking) return;
+      tTracking = false;
+      var touch = e.changedTouches && e.changedTouches[0];
+      if (!touch) return;
+      var dx = touch.clientX - tStartX;
+      var dy = touch.clientY - tStartY;
+      var dt = Date.now() - tStartTime;
+      if (dt < 900 && Math.abs(dx) > 54 && Math.abs(dx) > Math.abs(dy) * 1.45) {
+        if (dx < 0) goNext(); else goPrev();
+      }
+    }, { passive: true });
+    stage.addEventListener('touchcancel', function () { tTracking = false; }, { passive: true });
+
+    window.addEventListener('resize', function () {
+      resizeSnow();
+      updateScrollHint();
+    });
+    window.addEventListener('orientationchange', function () {
+      setTimeout(function () { resizeSnow(); updateScrollHint(); }, 220);
+    });
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stopSnow(); else if (snowOn) startSnow();
+    });
+    window.addEventListener('hashchange', function () {
+      if (drawerOpen) return;
+      var id = (window.location.hash || '').replace(/^#/, '');
+      var idx = slideById(id);
+      if (idx >= 0 && idx !== current) goTo(idx, { silent: true });
+    });
+  }
+
+  /* ======================================================================
+     12. Inicio
+     ====================================================================== */
+  function init() {
+    document.body.classList.toggle('local-file', !CAN_EMBED);
+    buildDrawer();
+    renderSlides();
+    wireEvents();
+
+    // Preferencias guardadas
+    var storedFont = parseFloat(readStore(STORE.font));
+    if (isFinite(storedFont) && storedFont >= MIN_SCALE && storedFont <= MAX_SCALE) textScale = storedFont;
+    applyTextScale(textScale, { updateHint: false });
+
+    var storedSnow = readStore(STORE.snow);
+    if (storedSnow === '0') snowOn = false;
+    else if (storedSnow === '1') snowOn = true;
+    else snowOn = !reduceMotion; // si no hay preferencia, respeta "reducir movimiento"
+    resizeSnow();
+    setSnow(snowOn);
+
+    // Diapositiva inicial según el hash (p. ej. #gozo-5)
+    var startId = (window.location.hash || '').replace(/^#/, '');
+    var startIdx = slideById(startId);
+    if (startIdx < 0) startIdx = 0;
+    current = startIdx;
+    if ('inert' in drawer) drawer.inert = true;
+    goTo(current, { resetScroll: true });
+    syncFullscreenUI();
+
+    // Primer gesto del usuario: reanuda la nieve si el navegador la pausó.
+    if (snowOn) startSnow();
+    setTimeout(updateScrollHint, 350);
+    window.addEventListener('load', function () { updateScrollHint(); resizeSnow(); });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+</body>
+</html>
