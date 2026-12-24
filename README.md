@@ -12,6 +12,6 @@ Presentación completa de la Novena de Aguinaldos (Día 9, 24 de diciembre) para
 
 > `index.html` es una copia exacta de `novena.html` (el archivo fuente local).
 
-## Contenido (32 diapositivas)
+## Contenido (31 diapositivas)
 
 Portada · Oración para todos los días · Consideración del Día 9 · Oración a la Santísima Virgen · Oración a San José · Gozos (13 diapositivas) · Oración al Niño Jesús · Villancicos (5 videos con letra)

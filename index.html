@@ -164,7 +164,7 @@ body.on-cover .brand { opacity: 0; transform: translateY(-5px); }
 }
 .slide-inner > * { flex-shrink: 0; }
 .layout-cover .slide-inner { max-width: 1460px; }
-.layout-gozo .slide-inner { max-width: 1280px; }
+.layout-gozo .slide-inner { max-width: 1520px; }
 .layout-songs-menu .slide-inner { max-width: 1380px; }
 .layout-video .slide-inner { max-width: 1240px; }
 
@@ -299,12 +299,12 @@ body.on-cover .brand { opacity: 0; transform: translateY(-5px); }
 .callout-sub { font-size: .72em; line-height: 1.4; color: var(--cream-soft); letter-spacing: .015em; }
 
 /* ---------- Gozos ---------- */
-.gozo-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(22px, 4vw, 62px); align-items: center; }
+.gozo-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .68fr); gap: clamp(22px, 3.4vw, 54px); align-items: center; }
 .gozo-stanza { min-width: 0; }
-.gozo-lines { margin: .4em 0 0; font-family: var(--font-serif); font-weight: 500; font-size: 1.23em; line-height: 1.56; color: var(--cream); letter-spacing: .002em; }
+.gozo-lines { margin: .4em 0 0; font-family: var(--font-serif); font-weight: 500; font-size: 1.44em; line-height: 1.5; color: var(--cream); letter-spacing: .002em; }
 .coro-gold {
-  position: relative; overflow: hidden; text-align: center;
-  padding: 1.1em 1.25em 1.15em; border-radius: 24px;
+  position: relative; overflow: hidden; text-align: center; justify-self: end; width: 100%; max-width: 460px;
+  padding: 1em 1.1em 1.05em; border-radius: 24px;
   border: 1px solid rgba(212, 175, 55, .5);
   background: linear-gradient(155deg, rgba(212, 175, 55, .18) 0%, rgba(212, 175, 55, .06) 52%, rgba(4, 15, 23, .24) 100%);
   box-shadow: 0 22px 56px rgba(0, 0, 0, .24), inset 0 1px 0 rgba(251, 240, 204, .13), 0 0 40px rgba(212, 175, 55, .06);
@@ -607,7 +607,7 @@ body.drawer-open .drawer { transform: translate3d(0, 0, 0); visibility: visible;
   .cover-hint .hint-desktop { display: none; }
   .cover-hint .hint-mobile { display: inline; }
   .gozo-grid { grid-template-columns: 1fr; gap: clamp(16px, 2.8vh, 26px); align-items: start; }
-  .gozo-grid .coro-gold { width: 100%; }
+  .gozo-grid .coro-gold { width: 100%; max-width: none; justify-self: stretch; }
 }
 @media (max-width: 760px) {
   :root { --topbar-h: 52px; --dock-clear: 86px; }
@@ -628,9 +628,9 @@ body.drawer-open .drawer { transform: translate3d(0, 0, 0); visibility: visible;
   .slide-inner { font-size: calc(clamp(1.19rem, 0.95rem + 0.9vw, 1.7rem) * var(--text-scale, 1)); }
   .slide-title { font-size: 1.7em; }
   .slide-head { margin-bottom: clamp(12px, 2vh, 20px); }
-  .gozo-lines { font-size: 1.08em; line-height: 1.52; }
+  .gozo-lines { font-size: 1.18em; line-height: 1.48; }
   .coro-gold { padding: .9em 1em 1em; border-radius: 20px; }
-  .coro-gold-lines { font-size: 1.08em; }
+  .coro-gold-lines { font-size: 1.06em; }
   .prayer-callout { align-items: flex-start; padding: .76em .9em; gap: .75em; border-radius: 14px; }
   .beads { padding-top: .28em; }
   .song-grid { gap: 10px; }
@@ -684,9 +684,9 @@ body.drawer-open .drawer { transform: translate3d(0, 0, 0); visibility: visible;
   .song-meta { font-size: .6em; letter-spacing: .12em; }
   .song-cue { font-size: .68em; }
   .song-arrow svg { width: 1.05em; height: 1.05em; }
-  .gozo-lines { font-size: 1.12em; line-height: 1.46; }
+  .gozo-lines { font-size: 1.2em; line-height: 1.46; }
   .coro-gold { padding: .85em 1.05em .9em; }
-  .coro-gold-lines { font-size: 1.08em; }
+  .coro-gold-lines { font-size: 1.06em; }
   .video-frame { max-width: 740px; }
   .video-caption { margin-top: .55em; }
   .video-note { margin-top: .45em; }
@@ -703,7 +703,7 @@ body.drawer-open .drawer { transform: translate3d(0, 0, 0); visibility: visible;
   <div class="bg" aria-hidden="true"><div class="bg-glow"></div><div class="bg-noise"></div></div>
   <canvas id="snow" aria-hidden="true"></canvas>
 
-  <div class="progress" role="progressbar" aria-label="Progreso de la presentación" aria-valuemin="1" aria-valuemax="32" aria-valuenow="1" id="progress">
+  <div class="progress" role="progressbar" aria-label="Progreso de la presentación" aria-valuemin="1" aria-valuemax="31" aria-valuenow="1" id="progress">
     <div class="progress-bar" id="progressBar"></div>
   </div>
 
@@ -736,7 +736,7 @@ body.drawer-open .drawer { transform: translate3d(0, 0, 0); visibility: visible;
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M15 5l-7 7 7 7"/></svg>
       <span class="dock-label">Anterior</span>
     </button>
-    <div class="counter" aria-hidden="true"><span id="curNum">01</span><span class="counter-slash">/</span><span id="totalNum">32</span></div>
+    <div class="counter" aria-hidden="true"><span id="curNum">01</span><span class="counter-slash">/</span><span id="totalNum">31</span></div>
     <button type="button" class="dock-btn nav-next" id="nextBtn" aria-label="Siguiente diapositiva" title="Siguiente (→ o Espacio)">
       <span class="dock-label">Siguiente</span>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
@@ -993,20 +993,13 @@ body.drawer-open .drawer { transform: translate3d(0, 0, 0); visibility: visible;
       '<div class="final-ornament anim" aria-hidden="true">' + STAR_SMALL + '</div>'
   });
 
-  /* ---------- 3. Oración a la Santísima Virgen ---------- */
+  /* ---------- 3. Oración a la Santísima Virgen (una sola diapositiva) ---------- */
   addSlide({
-    id: 'virgen-1', group: 'virgen', layout: 'prayer', title: 'Oración a la Santísima Virgen',
+    id: 'virgen-1', group: 'virgen', layout: 'prayer', title: 'Oración a la Santísima Virgen', label: 'Oración a la Santísima Virgen, con tres Avemarías',
     html:
-      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Oración a la Santísima Virgen · 1 de 2</div></div><h2 class="slide-title anim">Oración a la Santísima Virgen</h2><div class="title-rule anim" aria-hidden="true"></div></header>' +
+      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Oración a la Santísima Virgen</div></div><h2 class="slide-title anim">Oración a la Santísima Virgen</h2><div class="title-rule anim" aria-hidden="true"></div></header>' +
       prayerBlock([
-        'Soberana María, que por vuestras grandes virtudes y especialmente por vuestra humildad, merecisteis que todo un Dios os escogiese por Madre suya. Os suplico que vos misma preparéis y dispongáis mi alma, y la de todos los que en este tiempo hicieren esta novena, para el nacimiento espiritual de vuestro adorado Hijo.'
-      ])
-  });
-  addSlide({
-    id: 'virgen-2', group: 'virgen', layout: 'prayer', title: 'Oración a la Santísima Virgen', label: 'Oración a la Santísima Virgen, continuación',
-    html:
-      '<header class="slide-head"><div class="head-top"><div class="kicker anim">Oración a la Santísima Virgen · 2 de 2</div></div></header>' +
-      prayerBlock([
+        'Soberana María, que por vuestras grandes virtudes y especialmente por vuestra humildad, merecisteis que todo un Dios os escogiese por Madre suya. Os suplico que vos misma preparéis y dispongáis mi alma, y la de todos los que en este tiempo hicieren esta novena, para el nacimiento espiritual de vuestro adorado Hijo.',
         '¡Oh dulcísima Madre! Comunicadme algo del profundo recogimiento y divina ternura con que le aguardasteis vos, para que nos hagáis menos indignos de verle, amarle y adorarle por toda la eternidad. ' + amen()
       ]) +
       callout(3, 'Se rezan tres Avemarías.', 'Tres veces el Ave María, con el corazón puesto en María.')
@@ -1026,10 +1019,9 @@ body.drawer-open .drawer { transform: translate3d(0, 0, 0); visibility: visible;
 
   /* ---------- 5. Gozos · Aspiraciones para la venida del Niño Dios (13 diapositivas) ---------- */
   var GOZO_TITULO = '<span class="gozo-heading-main">Gozos</span> <span class="gozo-dash">—</span> Aspiraciones para la venida del Niño Dios';
-  var CORO_GOZO = 'Dulce Jesús mío, mi Niño adorado,<br><strong>¡Ven a nuestras almas!<br>¡Ven, no tardes tanto!</strong>';
-  var CORO_GOZO_RESPUESTA = '<strong>¡Ven a nuestras almas!<br>¡Ven, no tardes tanto!</strong>';
+  var CORO_GOZO = '<strong>¡Ven a nuestras almas!<br>¡Ven, no tardes tanto!</strong>';
   var GOZOS = [
-    { etiqueta: 'Coro de apertura', coroLabel: 'Coro de apertura · Todos responden', coro: CORO_GOZO_RESPUESTA, lineas: ['Dulce Jesús mío,', 'mi Niño adorado,'] },
+    { etiqueta: 'Coro de apertura', coroLabel: 'Coro de apertura · Todos responden', lineas: ['Dulce Jesús mío,', 'mi Niño adorado,'] },
     { etiqueta: 'Estrofa 2', lineas: ['¡Oh Sapiencia suma del Dios soberano,', 'que a infantil alcance te rebajas sacro!', '¡Oh Divino Niño, ven para enseñarnos', 'la prudencia que hace verdaderos sabios!'] },
     { etiqueta: 'Estrofa 3', lineas: ['¡Oh, Adonaí potente, que a Moisés hablando,', 'de Israel al pueblo diste los mandatos!', '¡Ah, ven prontamente para rescatarnos,', 'y que un niño débil muestre fuerte brazo!'] },
     { etiqueta: 'Estrofa 4', lineas: ['¡Oh raíz sagrada de José, que en lo alto', 'presentas al orbe tu fragante nardo!', '¡Dulcísimo Niño que has sido llamado', 'lirio de los valles, bella flor del campo!'] },
@@ -1146,7 +1138,7 @@ body.drawer-open .drawer { transform: translate3d(0, 0, 0); visibility: visible;
             '<div class="video-ratio">' + player + '</div>' +
           '</div>' +
           '<p class="video-caption"><span class="star">✦</span> ' + song.title + ' · Letra en el video <span class="star">✦</span></p>' +
-          (CAN_EMBED ? '' : '<p class="video-note">Para verlo incrustado aquí, abre la novena en línea: <code>https://jdavidcarreno.github.io/novena/</code> · o en esta computadora, con <code>./abrir_novena.sh</code> sobre <code>http://localhost</code>. YouTube bloquea la reproducción incrustada cuando el archivo se abre directo del disco (Error 153).</p>') +
+          (CAN_EMBED ? '' : '<p class="video-note">Para verlo incrustado, abre la novena en línea: <code>jdavidcarreno.github.io/novena</code> · o sirve localmente con <code>./abrir_novena.sh</code>. YouTube bloquea el <code>file://</code> (Error 153).</p>') +
         '</div>'
     });
   });
@@ -1158,7 +1150,7 @@ body.drawer-open .drawer { transform: translate3d(0, 0, 0); visibility: visible;
     { group: 'inicio', num: '01', title: 'Portada', meta: 'Día 9 · 24 de diciembre', go: 'cover' },
     { group: 'diaria', num: '02', title: 'Oración para todos los días', meta: '2 diapositivas · Gloria al Padre', go: 'daily-1' },
     { group: 'consideracion', num: '03', title: 'Consideración del Día 9', meta: '5 diapositivas', go: 'cons-1' },
-    { group: 'virgen', num: '04', title: 'Oración a la Santísima Virgen', meta: '2 diapositivas · 3 Avemarías', go: 'virgen-1' },
+    { group: 'virgen', num: '04', title: 'Oración a la Santísima Virgen', meta: '1 diapositiva · 3 Avemarías', go: 'virgen-1' },
     { group: 'jose', num: '05', title: 'Oración a San José', meta: 'Con Padre Nuestro, Ave María y Gloria', go: 'jose-1' },
     { group: 'gozos', num: '06', title: 'Gozos', meta: '13 diapositivas · Aspiraciones para la venida del Niño Dios', go: 'gozo-1' },
     { group: 'nino', num: '07', title: 'Oración al Niño Jesús', meta: '2 diapositivas', go: 'child-1' },
